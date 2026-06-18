@@ -1,0 +1,1626 @@
+<!DOCTYPE html>
+<html lang="zh-CN"  class="webplus-list"  >
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta name="render" content="webkit" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+		<title>专任教师</title>
+		
+<link type="text/css" href="/_css/_system/system.css" rel="stylesheet"/>
+<link type="text/css" href="/_js/_portletPlugs/sudyNavi/css/sudyNav.css" rel="stylesheet" />
+<link type="text/css" href="/_js/_portletPlugs/datepicker/css/datepicker.css" rel="stylesheet" />
+<link type="text/css" href="/_js/_portletPlugs/simpleNews/css/simplenews.css" rel="stylesheet" />
+
+<script language="javascript" src="/_js/sudy-jquery-autoload.js" jquery-src="/_js/jquery-2.x.min.js" sudy-wp-context="" sudy-wp-siteId="289"></script>
+<script language="javascript" src="/_js/jquery-migrate.min.js"></script>
+<script language="javascript" src="/_js2/loadStyle.js" sys-path="/_upload/site/1/style/1/1.css"  site-path="/_upload/site/01/21/289/style/282/282.css" ></script>
+<script language="javascript" src="/_js2/grayscale.js"   ></script>
+<script language="javascript" src="/_js/jquery.sudy.wp.visitcount.js"></script>
+<script type="text/javascript" src="/_js/_portletPlugs/sudyNavi/jquery.sudyNav.js"></script>
+<script type="text/javascript" src="/_js/_portletPlugs/datepicker/js/jquery.datepicker.js"></script>
+<script type="text/javascript" src="/_js/_portletPlugs/datepicker/js/datepicker_lang_HK.js"></script>
+<link rel="stylesheet" href="/_upload/tpl/04/5d/1117/template1117/static/css/bootstrap.min.css" />
+		<link rel="stylesheet" href="/_upload/tpl/04/5d/1117/template1117/static/css/base.css" />
+		<link rel="stylesheet" href="/_upload/tpl/04/5d/1117/template1117/static/css/style.css" />
+		<link rel="stylesheet" href="/_upload/tpl/04/5d/1117/template1117/static/css/pagination.css" />
+		
+	</head>
+	<body>
+		<!-- Common Header -->
+		<header class="outer header">
+			<div class="inner">
+				<div class="container">
+					<div class="header-bar">
+						<div class="header-search">
+							<a href="javascript:void(0)" title="搜索" onclick="searchShow()">
+								<i>
+									<img src="/_upload/tpl/04/5d/1117/template1117/static/img/icon/icon_search.png" alt="搜索" />
+								</i>
+							</a>
+							<div class="search-box" frag="窗口51" portletmode="search" style="display: none">
+    <div class="wp_search">
+        <table>
+            <tr>
+                <td height="25px">
+                    <input id="keyword" name="keyword" style="width: 150px" class="keyword" type="text" value="请输入关键字" onfocus="if (this.value === '请输入关键字') { this.value = ''; }"
+                           onblur="if (this.value === '') { this.value = '请输入关键字'; }" onkeydown="return onKeyEvent(event);"/>
+                </td>
+                <td>
+					<input type="hidden" id="securl" value="/_web/_search/api/search/new.rst?locale=zh_CN&request_locale=zh_CN&context=&_p=YXM9Mjg5JnQ9MTExNyZkPTU0ODkmcD0yJmY9MTEyNDkmbT1TTiZ8Ym5uQ29sdW1uVmlydHVhbE5hbWU9MTEyNDkm"/>
+                    <input name="btnsearch" class="search" type="submit" value="" onclick="checkValues();"/>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+<script>
+    function onKeyEvent(event){
+        if (event.keyCode != '13') {
+            return;
+        }
+        checkValues();
+    }
+    function checkValues(){
+		var url = $("#securl").val();
+        var keyword = $("input[name='keyword']").val();
+		if (keyword === '请输入关键字') {
+			keyword = ''; 
+		}
+		if (keyword !== '') {
+			keyword = encodeURI(encodeURI(keyword));
+			url = url + "&keyword=" + keyword;
+		}
+        window.open(url);
+    }
+</script></div>
+						</div>
+						<div class="header-link">
+							<span>
+								<a href="http://scst.suda.edu.cn/main.htm" title="中文" target="_blank">中文</a>
+							</span>
+							|
+							<span>
+								<a href="javascript:void(0)" title="English" target="_blank">English</a>
+							</span>
+						</div>
+					</div>
+					<div class="header-logo">
+						<a href="http://scst.suda.edu.cn/main.htm" title="苏州大学计算机科学与技术学院(软件学院)" target="_blank">
+							<img src="/_upload/tpl/04/5d/1117/template1117/static/img/header_logo.png" alt="苏州大学计算机科学与技术学院(软件学院)" />
+						</a>
+					</div>
+				</div>
+			</div>
+		</header>
+
+		<!-- Common Nav -->
+		<nav class="outer header-nav">
+			<div class="inner container" frag="窗口2">
+				<button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#nav" aria-expanded="false">
+					<span class="glyphicon glyphicon-menu-hamburger" aria-hidden="true"></span>
+				</button>
+				<div class="site-nav collapse navbar-collapse" id="nav">
+					
+					<ul class="nav navbar-nav">
+						
+						<li class="dropdown">
+							<a class="dropdown-toggle" href="http://scst.suda.edu.cn/main.htm" target="_self" title="网站首页" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown">网站首页</a>
+							
+						</li>
+						
+						<li class="dropdown">
+							<a class="dropdown-toggle" href="/11195/list.htm" target="_self" title="学院概况" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown">学院概况</a>
+							
+							<ul class="dropdown-menu">
+								
+								<li>
+									<a href="/11238/list.htm" target="_self" title="学院简介">学院简介</a>
+								</li>
+								
+								<li>
+									<a href="/11241/list.htm" target="_self" title="历史沿革">历史沿革</a>
+								</li>
+								
+								<li>
+									<a href="/11240/list.htm" target="_self" title="现任领导">现任领导</a>
+								</li>
+								
+								<li>
+									<a href="/11239/list.htm" target="_self" title="机构设置">机构设置</a>
+								</li>
+								
+								<li>
+									<a href="/11242/list.htm" target="_self" title="办学资源">办学资源</a>
+								</li>
+								
+								<li>
+									<a href="/xkqk/list.htm" target="_self" title="学科情况">学科情况</a>
+								</li>
+								
+								<li>
+									<a href="/11243/list.htm" target="_self" title="联系方式">联系方式</a>
+								</li>
+								
+								<li>
+									<a href="/ssyjx/list.htm" target="_self" title="师生意见箱">师生意见箱</a>
+								</li>
+								
+							</ul>
+							
+						</li>
+						
+						<li class="dropdown">
+							<a class="dropdown-toggle" href="/11197/list.htm" target="_self" title="师资中心" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown">师资中心</a>
+							
+							<ul class="dropdown-menu">
+								
+								<li>
+									<a href="/11248/list.htm" target="_self" title="师资概况">师资概况</a>
+								</li>
+								
+								<li>
+									<a href="/11249/list.htm" target="_self" title=" 教职工名单"> 教职工名单</a>
+								</li>
+								
+								<li>
+									<a href="/11250/list.htm" target="_self" title=" 导师简介"> 导师简介</a>
+								</li>
+								
+								<li>
+									<a href="/11251/list.htm" target="_self" title=" 兼职师资"> 兼职师资</a>
+								</li>
+								
+							</ul>
+							
+						</li>
+						
+						<li class="dropdown">
+							<a class="dropdown-toggle" href="/11198/list.htm" target="_self" title=" 科学研究" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown"> 科学研究</a>
+							
+							<ul class="dropdown-menu">
+								
+								<li>
+									<a href="/yjzx/list.htm" target="_self" title="研究中心">研究中心</a>
+								</li>
+								
+								<li>
+									<a href="/11253/list.htm" target="_self" title=" 科研机构"> 科研机构</a>
+								</li>
+								
+								<li>
+									<a href="/11254/list.htm" target="_self" title=" 科研项目"> 科研项目</a>
+								</li>
+								
+								<li>
+									<a href="/11255/list.htm" target="_self" title=" 科研论文"> 科研论文</a>
+								</li>
+								
+								<li>
+									<a href="/11256/list.htm" target="_self" title="知识产权">知识产权</a>
+								</li>
+								
+								<li>
+									<a href="/11257/list.htm" target="_self" title=" 科研政策"> 科研政策</a>
+								</li>
+								
+							</ul>
+							
+						</li>
+						
+						<li class="dropdown">
+							<a class="dropdown-toggle" href="/11199/list.htm" target="_self" title="人才培养" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown">人才培养</a>
+							
+							<ul class="dropdown-menu">
+								
+								<li>
+									<a href="/shpgzt/list.htm" target="_self" title="审核评估专题">审核评估专题</a>
+								</li>
+								
+								<li>
+									<a href="/11229/list.htm" target="_self" title="博士生">博士生</a>
+								</li>
+								
+								<li>
+									<a href="/11230/list.htm" target="_self" title=" 硕士生"> 硕士生</a>
+								</li>
+								
+								<li>
+									<a href="/11231/list.htm" target="_self" title=" 本科生"> 本科生</a>
+								</li>
+								
+								<li>
+									<a href="/11234/list.htm" target="_self" title=" 图灵班"> 图灵班</a>
+								</li>
+								
+								<li>
+									<a href="/tljt/list.htm" target="_self" title="图灵讲堂">图灵讲堂</a>
+								</li>
+								
+								<li>
+									<a href="/zygcsb/list.htm" target="_self" title="卓越工程师班">卓越工程师班</a>
+								</li>
+								
+								<li>
+									<a href="/gjjl/list.htm" target="_self" title="国际交流">国际交流</a>
+								</li>
+								
+							</ul>
+							
+						</li>
+						
+						<li class="dropdown">
+							<a class="dropdown-toggle" href="/11201/list.htm" target="_self" title="党群工作" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown">党群工作</a>
+							
+							<ul class="dropdown-menu">
+								
+								<li>
+									<a href="/xydw/list.htm" target="_self" title="学院党委">学院党委</a>
+								</li>
+								
+								<li>
+									<a href="/jczz/list.htm" target="_self" title="基层组织">基层组织</a>
+								</li>
+								
+								<li>
+									<a href="/fdxgz/list.htm" target="_self" title="分党校工作">分党校工作</a>
+								</li>
+								
+								<li>
+									<a href="/11264/list.htm" target="_self" title=" 发展工作"> 发展工作</a>
+								</li>
+								
+								<li>
+									<a href="/11265/list.htm" target="_self" title=" 关工委工作"> 关工委工作</a>
+								</li>
+								
+								<li>
+									<a href="/11260/list.htm" target="_self" title=" 规章制度"> 规章制度</a>
+								</li>
+								
+								<li>
+									<a href="/11262/list.htm" target="_self" title=" 专题活动"> 专题活动</a>
+								</li>
+								
+								<li>
+									<a href="/xxyd/list.htm" target="_self" title="学习园地">学习园地</a>
+								</li>
+								
+								<li>
+									<a href="/qsdjgzybzbcj/list.htm" target="_self" title="全省党建工作样板支部创建">全省党建工作样板支部...</a>
+								</li>
+								
+								<li>
+									<a href="/szdxjsdzbsjsfgzscj/list.htm" target="_self" title="苏州大学教师党支部书记示范工作室创建">苏州大学教师党支部书...</a>
+								</li>
+								
+								<li>
+									<a href="/ghgz/list.htm" target="_self" title="工会工作">工会工作</a>
+								</li>
+								
+								<li>
+									<a href="/xjybzbjsb/list.htm" target="_self" title="校级样板支部建设">校级样板支部建设</a>
+								</li>
+								
+							</ul>
+							
+						</li>
+						
+						<li class="dropdown">
+							<a class="dropdown-toggle" href="/11200/list.htm" target="_self" title="学生工作" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown">学生工作</a>
+							
+							<ul class="dropdown-menu">
+								
+								<li>
+									<a href="/xskc/list.htm" target="_self" title="学生科创">学生科创</a>
+								</li>
+								
+								<li>
+									<a href="/28212/list.htm" target="_self" title="工作队伍">工作队伍</a>
+								</li>
+								
+								<li>
+									<a href="/11275/list.htm" target="_self" title=" 学工通知"> 学工通知</a>
+								</li>
+								
+								<li>
+									<a href="/xgxw/list.htm" target="_self" title="学工新闻">学工新闻</a>
+								</li>
+								
+								<li>
+									<a href="/28213/list.htm" target="_self" title="规章制度">规章制度</a>
+								</li>
+								
+								<li>
+									<a href="/28216/list.htm" target="_self" title="志愿服务">志愿服务</a>
+								</li>
+								
+								<li>
+									<a href="/28218/list.htm" target="_self" title="学生组织">学生组织</a>
+								</li>
+								
+								<li>
+									<a href="/28219/list.htm" target="_self" title="勤工助学">勤工助学</a>
+								</li>
+								
+								<li>
+									<a href="/28220/list.htm" target="_self" title="心理健康">心理健康</a>
+								</li>
+								
+								<li>
+									<a href="/28221/list.htm" target="_self" title="就业创业">就业创业</a>
+								</li>
+								
+								<li>
+									<a href="/czpb/list.htm" target="_self" title="成长陪伴">成长陪伴</a>
+								</li>
+								
+								<li>
+									<a href="/jxpt/list.htm" target="_self" title="家校平台">家校平台</a>
+								</li>
+								
+							</ul>
+							
+						</li>
+						
+						<li class="dropdown">
+							<a class="dropdown-toggle" href="/xqhz/list.htm" target="_self" title="合作交流" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown">合作交流</a>
+							
+							<ul class="dropdown-menu">
+								
+								<li>
+									<a href="/xqhz_30719/list.htm" target="_self" title="校企合作与交流">校企合作与交流</a>
+								</li>
+								
+								<li>
+									<a href="/gjhzyjl/list.htm" target="_self" title="国际合作与交流">国际合作与交流</a>
+								</li>
+								
+							</ul>
+							
+						</li>
+						
+						<li class="dropdown">
+							<a class="dropdown-toggle" href="/bmxy/list.htm" target="_self" title="保密学院" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown">保密学院</a>
+							
+							<ul class="dropdown-menu">
+								
+								<li>
+									<a href="/xyjj/list.htm" target="_self" title="学院简介">学院简介</a>
+								</li>
+								
+								<li>
+									<a href="/bmpx/list.htm" target="_self" title="保密培训">保密培训</a>
+								</li>
+								
+								<li>
+									<a href="/bmyj/list.htm" target="_self" title="保密研究">保密研究</a>
+								</li>
+								
+							</ul>
+							
+						</li>
+						
+						<li class="dropdown">
+							<a class="dropdown-toggle" href="/11232/list.htm" target="_self" title="继续教育" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown">继续教育</a>
+							
+							<ul class="dropdown-menu">
+								
+								<li>
+									<a href="/28237/list.htm" target="_self" title="成教工作">成教工作</a>
+								</li>
+								
+								<li>
+									<a href="/28238/list.htm" target="_self" title="自考工作">自考工作</a>
+								</li>
+								
+								<li>
+									<a href="/28239/list.htm" target="_self" title="培训工作">培训工作</a>
+								</li>
+								
+								<li>
+									<a href="/28240/list.htm" target="_self" title="留学项目">留学项目</a>
+								</li>
+								
+								<li>
+									<a href="/zxkc/list.htm" target="_self" title="在线课程">在线课程</a>
+								</li>
+								
+							</ul>
+							
+						</li>
+						
+						<li class="dropdown">
+							<a class="dropdown-toggle" href="/xyfw/list.htm" target="_self" title="校友工作" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown">校友工作</a>
+							
+							<ul class="dropdown-menu">
+								
+								<li>
+									<a href="/28241/list.htm" target="_self" title="校友服务">校友服务</a>
+								</li>
+								
+								<li>
+									<a href="/28243/list.htm" target="_self" title="毕业校友录">毕业校友录</a>
+								</li>
+								
+								<li>
+									<a href="/28244/list.htm" target="_self" title="校友活动">校友活动</a>
+								</li>
+								
+								<li>
+									<a href="/xyh/list.htm" target="_self" title="校友会">校友会</a>
+								</li>
+								
+							</ul>
+							
+						</li>
+						
+					</ul>
+					
+				</div>
+			</div>
+		</nav>
+
+		<script>
+			function searchShow() {
+        if ($(".search-box").hasClass("active")) {
+          $(".search-box").fadeOut();
+          $(".search-box").removeClass("active");
+        } else {
+          $(".search-box").addClass("active");
+          $(".search-box").fadeIn();
+        }
+      }
+		</script>
+
+		<section class="outer column-banner">
+			<div class="inner" frag="窗口3" portletmode="simpleColumnAttri">
+				<div class="column-img" style="background-image: url(/_upload/column/2b/bd/11197/picture.jpg)"></div>
+				<div class="banner-overlay"></div>
+			</div>
+		</section>
+
+		<!-- Column Content -->
+		<section class="outer column">
+			<div class="inner container">
+
+				<div class="row">
+					<div class="col-lg-3 col-md-3 col-sm-12 col-xs-12">
+						<div class="column-sidebar">
+							<div frag="窗口4" portletmode="simpleColumnAttri">
+								<div class="column-name">师资中心</div>
+							</div>
+							<div id="columnNav" class="" frag="窗口5" portletmode="simpleColumnList">
+								<div class="col-list">
+									
+									<ul>
+										
+										<li class="">
+											<a href="/11248/list.htm" title="师资概况">师资概况</a>
+											
+										</li>
+										
+										<li class="selected">
+											<a href="/11249/list.htm" title=" 教职工名单"> 教职工名单</a>
+											
+											<div class="col-sublist" id="subnavMenu">
+												<ul>
+													
+													<li class="">
+														<a href="/29544/list.htm" title="专任教师" target="_self">专任教师<span class="glyphicon glyphicon-menu-right"></span>
+														</a>
+														
+													</li>
+													
+													<li class="">
+														<a href="/29545/list.htm" title="实验室人员" target="_self">实验室人员<span class="glyphicon glyphicon-menu-right"></span>
+														</a>
+														
+													</li>
+													
+													<li class="">
+														<a href="/29546/list.htm" title="行政办公室" target="_self">行政办公室<span class="glyphicon glyphicon-menu-right"></span>
+														</a>
+														
+													</li>
+													
+												</ul>
+											</div>
+											
+										</li>
+										
+										<li class="">
+											<a href="/11250/list.htm" title=" 导师简介"> 导师简介</a>
+											
+										</li>
+										
+										<li class="">
+											<a href="/11251/list.htm" title=" 兼职师资"> 兼职师资</a>
+											
+										</li>
+										
+									</ul>
+									
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<style>
+						.column-teacher-list{
+							padding: 10px 15px;
+						}
+						.column-teacher-item {
+							padding: 18px 0 4px;
+							text-align: center;
+						}
+						.column-teacher-item img {
+							width: 180px;
+							height: 240px;
+						}
+						.column-teacher-item h3 {
+							margin-top: 4px;
+							font-size: 16px;
+							color: #0046a5;
+							line-height: 30px;
+						}
+						.column-teacher-item p {
+							min-height: 42px;
+							font-size: 14px;
+							color: #666;
+						}
+					</style>
+					<div class="col-lg-9 col-md-9 col-sm-12 col-xs-12">
+						<div class="column-content">
+
+							<div frag="窗口6" portletmode="simpleColumnAttri">
+								<div class="column-title">
+									专任教师
+									<div class="column-breadcrumb">
+										<i class="glyphicon glyphicon-home" aria-hidden="true"></i>
+										<a href="/main.htm" target="_self">首页</a><span class='possplit'>&nbsp;&nbsp;</span><a href="/11197/list.htm" target="_self">师资中心</a><span class='possplit'>&nbsp;&nbsp;</span><a href="/11249/list.htm" target="_self"> 教职工名单</a><span class='possplit'>&nbsp;&nbsp;</span><a href="/29544/list.htm" target="_self">专任教师</a>
+									</div>
+								</div>
+							</div>
+
+							<div class="subDoctor_year">
+								<span>字母检索：</span>
+								<div class="subDoctor_year_info subDoctor_year_info_a">
+									<a href="javascript:void(0)" class="filter-item active">全部</a>
+									<a href="javascript:void(0)" class="filter-item">A</a>
+									<a href="javascript:void(0)" class="filter-item">B</a>
+									<a href="javascript:void(0)" class="filter-item">C</a>
+									<a href="javascript:void(0)" class="filter-item">D</a>
+									<a href="javascript:void(0)" class="filter-item">E</a>
+									<a href="javascript:void(0)" class="filter-item">F</a>
+									<a href="javascript:void(0)" class="filter-item">G</a>
+									<a href="javascript:void(0)" class="filter-item">H</a>
+									<a href="javascript:void(0)" class="filter-item">I</a>
+									<a href="javascript:void(0)" class="filter-item">J</a>
+									<a href="javascript:void(0)" class="filter-item">K</a>
+									<a href="javascript:void(0)" class="filter-item">L</a>
+									<a href="javascript:void(0)" class="filter-item">M</a>
+									<a href="javascript:void(0)" class="filter-item">N</a>
+									<a href="javascript:void(0)" class="filter-item">O</a>
+									<a href="javascript:void(0)" class="filter-item">P</a>
+									<a href="javascript:void(0)" class="filter-item">Q</a>
+									<a href="javascript:void(0)" class="filter-item">R</a>
+									<a href="javascript:void(0)" class="filter-item">S</a>
+									<a href="javascript:void(0)" class="filter-item">T</a>
+									<a href="javascript:void(0)" class="filter-item">U</a>
+									<a href="javascript:void(0)" class="filter-item">V</a>
+									<a href="javascript:void(0)" class="filter-item">W</a>
+									<a href="javascript:void(0)" class="filter-item">X</a>
+									<a href="javascript:void(0)" class="filter-item">Y</a>
+									<a href="javascript:void(0)" class="filter-item">Z</a>
+								</div>
+							</div>
+							<div class="column-teacher-list" frag="窗口30" portletmode="simpleList">								<div class="row">
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="C">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/93/f8/2a02da1a437284766c8eacc6db72/f6c91623-436b-44e7-8e96-5521b008907e.jpg" alt="崔爽" />
+												<h3>崔爽</h3>
+												<p><a href='/1f/58/c29544a597848/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="C">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/57/d5/69a9193341cda2f02261278643a5/00bb683a-563c-4acc-9ef3-463b286591da.jpg" alt="晁平复" />
+												<h3>晁平复</h3>
+												<p><a href='/49/5c/c29544a543068/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="C">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/96/44/d47e4c724b13932633a7dc707510/3dcac29c-4301-401a-a0dc-7faa65c0109f.jpg" alt="曹敏" />
+												<h3>曹敏</h3>
+												<p><a href='/49/62/c29544a543074/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="C">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/57/57/c9058e6b498f9a34117f8d03d2cc/7b2a89a0-8a6b-4ebc-ba97-9ec6f99852fb.jpg" alt="曹自强" />
+												<h3>曹自强</h3>
+												<p><a href='/49/63/c29544a543075/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="C">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/e6/5f/b48601634e439d03372a195fc605/236822c6-a17a-48b5-97c8-11d0f034d1bb.jpg" alt="程宝雷" />
+												<h3>程宝雷</h3>
+												<p><a href='/49/60/c29544a543072/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="C">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/76/e1/df6c67594a6c91ab672084d17f8f/6f54afbc-a7ee-4378-ba90-fa1c18032322.jpg" alt="蔡蔚然" />
+												<h3>蔡蔚然</h3>
+												<p><a href='/49/5e/c29544a543070/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="C">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/5d/29/bbcbe44c4c96ba011fe2723e66b4/ce4278a1-a0a7-4d06-b61f-54d110b6fd0d.jpg" alt="陈伟" />
+												<h3>陈伟</h3>
+												<p><a href='/49/64/c29544a543076/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="C">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/a8/db/9ed8bae54c259887d3eb240edeac/96aec3a4-94f1-4aee-9054-355132acc618.jpg" alt="陈冬火" />
+												<h3>陈冬火</h3>
+												<p><a href='/49/5f/c29544a543071/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="C">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/9a/cc/c867ddbf45fdb32c5f490715a19a/e73d520f-30e2-4b3f-b3ea-3b5d841edd8a.jpg" alt="陈宁" />
+												<h3>陈宁</h3>
+												<p><a href='/1f/4e/c29544a597838/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="C">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/9e/de/3442eb7b48ed94570d94713eb3b9/cddc83a9-5a28-4296-9160-3403d8de79af.jpg" alt="陈文亮" />
+												<h3>陈文亮</h3>
+												<p><a href='/49/61/c29544a543073/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="C">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/44/0f/d47b9cbf43aab10007e0e78a174c/4122c8f5-f437-4da3-9eda-84dd0243213f.jpg" alt="陈茜" />
+												<h3>陈茜</h3>
+												<p><a href='/49/b7/c29544a543159/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="C">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/4a/2e/1400ac2c4c029821c870744db13c/743c7469-62b5-400a-901b-75624f94e552.jpg" alt="陈越" />
+												<h3>陈越</h3>
+												<p><a href='/49/5d/c29544a543069/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="D">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/23/bd/1e3a31aa410eb874337c5693ed37/9966e241-5364-4ecc-85c7-6e07d008a786.jpg" alt="杜扬" />
+												<h3>杜扬</h3>
+												<p><a href='/49/65/c29544a543077/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="D">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/30/38/97c9a69c408da459c9d884d8b273/f113852f-2abf-4359-8a27-db1a8469ad38.jpg" alt="段湘煜" />
+												<h3>段湘煜</h3>
+												<p><a href='/49/66/c29544a543078/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="D">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/89/40/ffac4a42431a991ea1e3ee6a66b6/62491c93-fb69-4d96-89a7-b992556a3955.jpg" alt="邓滔" />
+												<h3>邓滔</h3>
+												<p><a href='/fc/02/c29544a654338/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="F">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/1f/c8/e915ffc14b62865595f08cca893c/cc8ec645-d11d-4991-b689-8cab379970db.jpg" alt="付国宏" />
+												<h3>付国宏</h3>
+												<p><a href='/49/69/c29544a543081/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="F">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/f5/56/f2819df849018cfe3a73794d406d/3b6734e8-5331-450d-8d3e-f88b61dc9f35.jpg" alt="冯思为" />
+												<h3>冯思为</h3>
+												<p><a href='/49/67/c29544a543079/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="F">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/4c/66/8d26a5064973a6f015975b5f59ba/3b070441-6b58-408f-abd3-8e3ef1fa5a7a.jpg" alt="房俊华" />
+												<h3>房俊华</h3>
+												<p><a href='/49/68/c29544a543080/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="F">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/36/10/3650c5524f59af646ab8968cc69e/cdf31ccf-e790-4ac6-92cd-a64970301252.jpg" alt="樊佳庆" />
+												<h3>樊佳庆</h3>
+												<p><a href='/49/bd/c29544a543165/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="F">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/64/10/2f4e511141a783dbfc09a946d92d/7670cf9c-71a6-4564-8319-e8bd3886a312.jpg" alt="樊建席" />
+												<h3>樊建席</h3>
+												<p><a href='/49/6a/c29544a543082/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="G">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/3e/f7/18b4b3a943419b6afa49ad5393ad/4dcbf79c-c1f2-4e91-884a-c32f74e6f051.jpg" alt="谷飞" />
+												<h3>谷飞</h3>
+												<p><a href='/49/6b/c29544a543083/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="G">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/fb/cc/0343b5e14a3a8df535f1211e717a/faff0122-e88f-4ad0-b765-93dd5e8bef3c.jpg" alt="贡正仙" />
+												<h3>贡正仙</h3>
+												<p><a href='/49/6d/c29544a543085/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="G">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/92/fa/f61ee4be4c739f8bf9f0fa6f6166/3b02d68b-6c4c-4f30-8783-cf3dd3a6fae4.jpg" alt="高国举" />
+												<h3>高国举</h3>
+												<p><a href='/49/6e/c29544a543086/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="G">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/f4/80/9d3e099441a5b73a826449ee2c21/4da2926e-1962-4d3d-bb84-8e798d7041b9.jpg" alt="高捷" />
+												<h3>高捷</h3>
+												<p><a href='/22/76/c29544a598646/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="G">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/ae/88/f77863f64fa7a8392d9e8065154e/5b7f549b-5d2f-41d4-89cf-430a49a94ede.jpg" alt="龚晨" />
+												<h3>龚晨</h3>
+												<p><a href='/49/6c/c29544a543084/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="H">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/95/92/b0f78c6f413bb93aa6e935b120ec/fa88216e-2733-4060-be74-4e0e68916cf0.jpg" alt="何红亮" />
+												<h3>何红亮</h3>
+												<p><a href='/49/70/c29544a543088/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="H">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/82/dc/97cb361b48dfbc5995f96868f103/3ad9590e-3432-4a02-91a5-572aaee3fefb.jpg" alt="洪宇" />
+												<h3>洪宇</h3>
+												<p><a href='/49/71/c29544a543089/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="H">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/db/46/6c2e7aa54035a99aa9a118f6da2e/a5071fa3-c659-40a2-a61a-359044f8485d.jpg" alt="韩冬" />
+												<h3>韩冬</h3>
+												<p><a href='/49/72/c29544a543090/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="H">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/7b/68/4bd3f1d941b6b7eefb58e27e82da/426735d1-ed50-4365-855a-db42e8d5e6df.jpg" alt="黄河" />
+												<h3>黄河</h3>
+												<p><a href='/49/6f/c29544a543087/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="J">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/87/37/521edaec41a38dfce09cf81d59cd/acfe4e55-b7ab-4ae7-99d9-04ebc464242f.jpg" alt="姜小峰" />
+												<h3>姜小峰</h3>
+												<p><a href='/49/74/c29544a543092/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="J">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/2e/92/a0f3565649ef8841612f1a52fc7b/72188234-1619-493e-b762-5353830b47eb.jpg" alt="季怡" />
+												<h3>季怡</h3>
+												<p><a href='/49/73/c29544a543091/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="J">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/f0/9f/b10cdcae42d69122f43103ac63e3/19ec8688-f935-4821-aef7-bafa69816374.jpg" alt="贾俊铖" />
+												<h3>贾俊铖</h3>
+												<p><a href='/49/76/c29544a543094/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="K">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/88/fb/5a4e62f24e278c400a931457812c/c821198a-0b85-4c6d-a877-c740bd3dda03.jpg" alt="孔芳" />
+												<h3>孔芳</h3>
+												<p><a href='/49/77/c29544a543095/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="L">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/dd/93/43b5079d4ab4afee8f3654c6a77f/4e0118c8-29c9-4b3a-9ece-09bd5a89aab7.jpg" alt="刘全" />
+												<h3>刘全</h3>
+												<p><a href='/49/89/c29544a543113/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="L">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/6b/61/0ec79c804dd6a0e3e7b23202b9f4/01c8a84e-788d-47c0-9ec4-3c06a8aac849.jpg" alt="刘力" />
+												<h3>刘力</h3>
+												<p><a href='/49/7b/c29544a543099/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="L">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/99/07/6303c0df44e982e515a1f8bcbcbf/6c68b8b8-c0db-4ab0-a968-c9807907de1a.jpg" alt="刘安" />
+												<h3>刘安</h3>
+												<p><a href='/49/83/c29544a543107/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="L">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/47/a2/539b110a4682b195e5b43d04a313/3f06733f-17e6-4ae1-8666-96ffde95858b.jpg" alt="刘晓升" />
+												<h3>刘晓升</h3>
+												<p><a href='/49/86/c29544a543110/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="L">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/4f/72/817a8f504751af71459ea17adc30/48f49e88-1f7f-48f0-a559-a28639ab695e.jpg" alt="刘纯平" />
+												<h3>刘纯平</h3>
+												<p><a href='/49/84/c29544a543108/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="L">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/75/24/d525f42048abb5347027de0e37b7/bfeffc7b-5dd6-45d9-98bb-92ad52b75e97.jpg" alt="吕强" />
+												<h3>吕强</h3>
+												<p><a href='/49/79/c29544a543097/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="L">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/d6/40/ec29d17f4051adc3838e2e0b3c8e/a3b530e4-79e5-4f69-9e94-b29d08b6fe61.jpg" alt="李俊涛" />
+												<h3>李俊涛</h3>
+												<p><a href='/49/88/c29544a543112/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="L">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/df/00/939371fb40b2aa459105b2bbcddf/8910fc14-6d15-4495-acd3-ad3e61ed436e.jpg" alt="李军辉" />
+												<h3>李军辉</h3>
+												<p><a href='/49/7d/c29544a543101/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="L">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/7e/21/c35a0a1342d8a9ce8df6b0942686/997f919e-2a26-485c-b29c-fc38a06aaf10.jpg" alt="李凡长" />
+												<h3>李凡长</h3>
+												<p><a href='/49/7c/c29544a543100/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="L">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/da/63/344774ce4551840b1b40f43dd66d/de3b1a22-03e0-41af-801b-ff6f34a57211.jpg" alt="李培峰" />
+												<h3>李培峰</h3>
+												<p><a href='/49/85/c29544a543109/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="L">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/6a/d9/85b212614b31b2e9a2cc4d898796/f1a2d1db-a202-47dc-8a5b-670d2927b0c6.jpg" alt="李寿山" />
+												<h3>李寿山</h3>
+												<p><a href='/49/7e/c29544a543102/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="L">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/0b/76/9ceb22ef468fb1821bb7c21ae76a/4fafb1aa-0a7c-4dd2-abcc-cd75238f1166.jpg" alt="李明翰" />
+												<h3>李明翰</h3>
+												<p><a href='/b3/00/c29544a570112/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="L">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/54/2f/5e7d2e03451f840a7e01a72b63c8/85377632-4368-4395-862f-024ba457086f.jpg" alt="李正华" />
+												<h3>李正华</h3>
+												<p><a href='/49/78/c29544a543096/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="L">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/a3/3d/0e4b94b248448f78be5f6e515834/a1fcff2d-1b19-42e4-be69-89798931d53b.jpg" alt="李蓥" />
+												<h3>李蓥</h3>
+												<p><a href='/49/80/c29544a543104/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="L">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/84/ae/b83601a84c0ab893356138cca3b9/9e089ffd-4f4b-4fbe-a2b4-ed7704d2551a.jpg" alt="梁合兰" />
+												<h3>梁合兰</h3>
+												<p><a href='/49/82/c29544a543106/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="L">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/96/cb/535aa27e438d9da4a6b201218702/4d12cc72-f0d8-4644-8f72-222b88476a4b.jpg" alt="罗喜召" />
+												<h3>罗喜召</h3>
+												<p><a href='/49/81/c29544a543105/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="L">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/3b/dc/f0449fe649408693eb6f34b28a93/bebb7412-aea1-475e-a32d-7d5705194c25.jpg" alt="罗路尧" />
+												<h3>罗路尧</h3>
+												<p><a href='/22/78/c29544a598648/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="P">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/4b/9f/4e8dd10e46649f0e0f34f6845ef3/55ca3487-d05c-4fa8-b7ad-b824a8a3b68e.jpg" alt="朴明浩" />
+												<h3>朴明浩</h3>
+												<p><a href='/49/8c/c29544a543116/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="Q">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/5f/c6/c174c31f4db58a19ebadbe399336/6b7700a9-f3d3-46ee-983f-06018a087852.jpg" alt="权丽君" />
+												<h3>权丽君</h3>
+												<p><a href='/49/8e/c29544a543118/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="Q">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/ec/44/01b694b041cab922493f01d9f759/c546f62b-134d-4783-afe3-f3f471ee6b76.jpg" alt="钱忠" />
+												<h3>钱忠</h3>
+												<p><a href='/49/8d/c29544a543117/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="Q">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/0e/05/f5ab83ae48afb699efc8f6d3e4b8/45f824cb-1970-4087-a95e-6c379ffb97f4.jpg" alt="钱龙华" />
+												<h3>钱龙华</h3>
+												<p><a href='/49/8f/c29544a543119/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="Q">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/22/d0/c905231042938733f75268af24ab/94ebfe92-9d7e-4274-a885-eaceb04bab01.jpg" alt="骞微著" />
+												<h3>骞微著</h3>
+												<p><a href='/49/90/c29544a543120/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="S">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/7b/6f/febaba2d4cd38227bea2eb245b5d/313a6fe8-5a6b-425f-af9f-b4fb14ff1105.jpg" alt="孙铭杰" />
+												<h3>孙铭杰</h3>
+												<p><a href='/49/ba/c29544a543162/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="T">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/ab/60/90e61e5d4b4fad2c9cd86ad94ad8/ec77bfc4-20fb-4658-aeed-0daf224e4cad.jpg" alt="汤健智" />
+												<h3>汤健智</h3>
+												<p><a href='/4a/cf/c29544a608975/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="W">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/0e/b4/da6055e14e24beaa8add34b1c5e6/158cba9f-1f97-4827-b580-9397ee39e4e5.jpg" alt="吴庭芳" />
+												<h3>吴庭芳</h3>
+												<p><a href='/49/95/c29544a543125/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="W">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/93/25/5b23ab8e4df9ada690d6ab578ff7/16c98a30-b674-4a98-ab72-d5d6760a63a6.png" alt="吴锦辉" />
+												<h3>吴锦辉</h3>
+												<p><a href='/8a/84/c29544a690820/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="W">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/0f/46/8073943349df8b22e75cf4428f9e/8a89d182-7159-43c0-9df4-a6c07673be54.jpg" alt="汪磊" />
+												<h3>汪磊</h3>
+												<p><a href='/8a/81/c29544a690817/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="W">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/b1/22/f05ac7f9486c9d6aa829b8260bbc/95dcb66e-ba03-4a72-8781-e3633b0d1a58.jpg" alt="汪笑宇" />
+												<h3>汪笑宇</h3>
+												<p><a href='/49/93/c29544a543123/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="W">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/f7/19/7fadca674a1993990ca89c2bc5a0/ae597b57-eb46-4009-8a2e-51ac98f55ff8.jpg" alt="王中卿" />
+												<h3>王中卿</h3>
+												<p><a href='/49/96/c29544a543126/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="W">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/44/ed/bde559734fce971c31c6a7a1708e/a6fb2e63-ed30-4c1e-a332-d7a46a3dcbd0.jpg" alt="王伟行" />
+												<h3>王伟行</h3>
+												<p><a href='/4a/ce/c29544a608974/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="W">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/32/78/49b2c3b34cf4910c801e0badaa09/024a103b-a316-4806-9403-7d398c175b8f.jpg" alt="王宜怀" />
+												<h3>王宜怀</h3>
+												<p><a href='/49/92/c29544a543122/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="W">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/3e/22/3bec92fa44f7b6a11b11d14d78f8/8564e36e-e896-478d-bfdc-9bdb2304fe10.jpg" alt="王岩" />
+												<h3>王岩</h3>
+												<p><a href='/49/97/c29544a543127/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="W">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/3c/71/a46e46f6497a93b2f728676959bb/50498409-b958-4038-b8b6-a65d61ddaa9d.png" alt="王晶晶" />
+												<h3>王晶晶</h3>
+												<p><a href='/49/9a/c29544a543130/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="W">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/e9/2f/a91336984f98b973e3ee36e2154d/0aad1ef5-e2bc-4d33-a689-b2fdd13cbac5.jpg" alt="王竞舟" />
+												<h3>王竞舟</h3>
+												<p><a href='/1f/4f/c29544a597839/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="W">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/ae/d6/04c8f2ff49bcb7fb51feec31d548/d027c623-9e1c-49ac-8387-9acdbc924104.jpg" alt="王红玲" />
+												<h3>王红玲</h3>
+												<p><a href='/49/9b/c29544a543131/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="W">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/55/5d/8572378a412db2046413a824a533/e077ea63-0d4e-4427-b1c1-995bca92c31c.jpg" alt="王辉" />
+												<h3>王辉</h3>
+												<p><a href='/49/9c/c29544a543132/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="W">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/95/20/9229e2504141ac3a25f6e601163b/2dd30132-6a9c-4692-8439-13d727c6719c.jpg" alt="王邦军" />
+												<h3>王邦军</h3>
+												<p><a href='/49/99/c29544a543129/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="X">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/13/68/21419dfd451e8c2b2ed68e75e320/b0edf713-d845-4b4d-a64b-b85e504e1b21.jpg" alt="夏文文" />
+												<h3>夏文文</h3>
+												<p><a href='/65/96/c29544a615830/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="X">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/fa/db/1c6a21c5476e9a924cd961c1ed08/2be20136-2142-43d2-b622-703b036b9ae8.jpg" alt="许佳捷" />
+												<h3>许佳捷</h3>
+												<p><a href='/49/9d/c29544a543133/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="Y">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/67/84/038e74e349ecac78d01713de3444/2f0000c8-4597-4487-94ac-50d2e273fec4.jpg" alt="姚望舒" />
+												<h3>姚望舒</h3>
+												<p><a href='/49/a0/c29544a543136/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="Y">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/34/2e/639cbd304680be3a4ad545c09d39/520c3a2c-46d6-413f-bb5f-5d1534b2fd79.jpg" alt="杨哲" />
+												<h3>杨哲</h3>
+												<p><a href='/49/9f/c29544a543135/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="Y">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/6d/08/69979aa940209d0ea80f8a9523ad/7b524fca-109d-4335-b934-b6d334f2cff7.jpg" alt="杨壮" />
+												<h3>杨壮</h3>
+												<p><a href='/49/a2/c29544a543138/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/55/a3/57bd35e043d8a455a3171a8c6cb7/6cab3bf2-1b38-43f1-83c0-d25efbb7c754.jpg" alt="杨璐" />
+												<h3>杨璐</h3>
+												<p><a href='/49/9e/c29544a543134/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="Z">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/96/59/15a67bf344ba921ecdaf6e72f3aa/66e14c39-a2c7-4b33-b3f4-745e5f6366b4.jpg" alt="周国栋" />
+												<h3>周国栋</h3>
+												<p><a href='/49/b2/c29544a543154/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="Z">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/bf/b1/abe2efd14e29bd6f70382142032b/f99049eb-8b77-46e6-8a12-f181945393e0.jpg" alt="周经亚" />
+												<h3>周经亚</h3>
+												<p><a href='/49/ac/c29544a543148/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="Z">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/b8/a9/01f6a82c4943951e3c78e4feec34/4d10b5c4-b9a3-49cb-8b9c-60d3bb8003d5.jpg" alt="张可" />
+												<h3>张可</h3>
+												<p><a href='/a5/56/c29544a566614/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="Z">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/8d/a4/c107b8e44e8aa757fe8341705e7a/269ac04d-80ed-4bbd-a783-975bc2a559df.jpg" alt="张妍" />
+												<h3>张妍</h3>
+												<p><a href='/50/57/c29544a544855/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="Z">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/6e/f4/846f838d475d9c2189da7c3736b1/e722698d-0b61-4374-9bf2-9880b19d0738.jpg" alt="张晨" />
+												<h3>张晨</h3>
+												<p><a href='/49/bb/c29544a543163/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="Z">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/3a/5b/4c8ed4654e75811db30a65c7c101/b43bfa0b-b719-4ff7-a94d-1cc930d238ff.jpg" alt="张栋" />
+												<h3>张栋</h3>
+												<p><a href='/49/b6/c29544a543158/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="Z">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/8c/b5/40eb186f43a7be343c487e2e0d89/81a46589-9d9a-4903-9e4e-df7db265d778.jpg" alt="张玉华" />
+												<h3>张玉华</h3>
+												<p><a href='/49/b3/c29544a543155/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="Z">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/e5/7f/26e824764ea8aa7d535fb460107c/eb390338-9d57-4c83-8216-4ad9dddc8e1a.jpg" alt="张莉" />
+												<h3>张莉</h3>
+												<p><a href='/49/ab/c29544a543147/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="Z">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/37/3e/2bdabc584728a7174d530704c747/a577acee-997b-4056-b779-b1725746cfd4.jpg" alt="朱巧明" />
+												<h3>朱巧明</h3>
+												<p><a href='/49/ae/c29544a543150/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="Z">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/e9/8e/23aacae24782a2b5b0df549e572f/fc0cfd04-38e3-44df-b490-e2ace8961c76.jpg" alt="朱斐" />
+												<h3>朱斐</h3>
+												<p><a href='/49/a5/c29544a543141/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="Z">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/01/a5/b2c7bd6b47e48b64c27a562583ec/493bf4a7-6ffb-402e-873e-7fc0055099d9.jpg" alt="朱晓旭" />
+												<h3>朱晓旭</h3>
+												<p><a href='/49/b1/c29544a543153/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="Z">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/89/6c/7b83837448d89031c629876c1726/9117dc78-a5e4-43c2-971d-5ed172be9bf7.jpg" alt="章晓芳" />
+												<h3>章晓芳</h3>
+												<p><a href='/49/b5/c29544a543157/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="Z">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/64/e0/871bf4e0468782dbd56b73f7ea1d/50dab144-f494-48a7-9d3d-1ef51f969347.jpg" alt="赵朋朋" />
+												<h3>赵朋朋</h3>
+												<p><a href='/49/a7/c29544a543143/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="Z">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/14/3a/0025cb004dd586c4ac1116fcfb54/dea42239-148c-4061-8059-8e3791933374.jpg" alt="赵雷" />
+												<h3>赵雷</h3>
+												<p><a href='/49/ad/c29544a543149/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="Z">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/ef/d4/5069ed5548bbbdfff11002b8561f/32ccdd01-6462-4b87-8c9c-86a5963c213a.jpg" alt="郑朝晖" />
+												<h3>郑朝晖</h3>
+												<p><a href='/49/a4/c29544a543140/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="Z">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/b8/e8/4b4a710148fdb3f275df207275db/ce44310e-7a1e-45c8-b910-7ff0f7583a6a.jpg" alt="钟宝江" />
+												<h3>钟宝江</h3>
+												<p><a href='/49/b4/c29544a543156/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+								</div>
+							<script> 
+var wp_pagingbarJson = [{ 
+'usedObj':'articleList', 
+'pagingType':'1', 
+'locale':'1', 
+'pageIndex':'1', 
+'pages':'1', 
+'pageSize':'150', 
+'total':'92', 
+'currURL':'/11249/list.htm', 
+'firstURL':'javascript:void(0);', 
+'prevURL':'javascript:void(0);', 
+'nextURL':'javascript:void(0);', 
+'lastURL':'javascript:void(0);' 
+}]; 
+</script> 
+</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Common Footer -->
+		<footer class="outer footer">
+			<div class="inner container">
+				<div class="row">
+					<div class="col-lg-8 col-md-8 col-sm-12 col-xs-12">
+						<div class="footer-item">
+							<div class="footer-logo">
+								<img src="/_upload/tpl/04/5d/1117/template1117/static/img/footer_logo.png" alt="苏州大学计算机科学与技术学院(软件学院)" />
+							</div>
+							<div class="footer-contact">
+								<p>联系方式：0512-65113107</p>
+								<p>联系地址：苏州市干将东路333号</p>
+								<p>邮编：215008</p>
+								<p>院长信箱：scst@suda.edu.cn</p>
+							</div>
+						</div>
+					</div>
+					<div class="col-lg-4 col-md-4 col-sm-12 col-xs-12">
+						<div class="footer-item">
+							<div class="footer-qrcode">
+								<img src="http://www.suda.edu.cn/images/weixin.jpg" alt="微信公众号" />
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>
+		<script src="/_upload/tpl/04/5d/1117/template1117/static/js/bootstrap.min.js"></script>
+		<script src="/_upload/tpl/04/5d/1117/template1117/static/js/app.js"></script>
+		<script>
+			var arr = [
+				"一",
+				"二",
+				"三",
+				"四",
+				"五",
+				"六",
+				"七",
+				"八",
+				"九",
+				"十",
+				"十一",
+				"十二"
+			];
+			$(".dateConvert").html(function () {
+				return arr[parseInt(this.innerHTML, 10) - 1] + "月";
+			});
+			$(".filter-item").click(function () {
+			var $filterItem = $(this);
+			var searchLetter = $filterItem.text();
+			console.log("点击了" + searchLetter)
+			$filterItem.addClass("active").siblings().removeClass("active");
+			if (searchLetter === "全部") {
+				$(".column-teacher").show();
+			} else {
+				$('.column-teacher[data-letter="' + searchLetter + '"]').show();
+				$('.column-teacher:not([data-letter="' + searchLetter + '"])').hide();
+			}
+			});
+		</script>
+	</body>
+</html>
+ <img src="/_visitcount?siteId=289&type=2&columnId=11249" style="display:none" width="0" height="0"/>

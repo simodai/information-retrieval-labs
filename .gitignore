@@ -1,0 +1,31 @@
+# Personal/original submission artifacts
+实验*/*[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]*/
+实验*/*[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]*.*
+*.doc
+*.docx
+*.pdf
+*.zip
+*.ppt
+*.pptx
+*.mp4
+*.jpg
+*.jpeg
+*.png
+
+# Editor/build/cache artifacts
+.vs/
+Debug/
+__pycache__/
+*.pyc
+*.pdb
+*.ilk
+*.obj
+*.exe
+*.tlog
+*.log
+*.pid
+
+# Large generated/model artifacts
+实验9/models/
+实验9/data/beir/
+实验9/runs/beir/*.tsv

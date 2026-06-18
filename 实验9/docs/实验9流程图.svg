@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eef2ff"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"/>
+    </marker>
+    <style>
+      .title { font-family: "Microsoft YaHei", "SimHei", Arial, sans-serif; font-size: 34px; font-weight: 700; fill: #0f172a; }
+      .sub { font-family: "Microsoft YaHei", "SimHei", Arial, sans-serif; font-size: 18px; fill: #475569; }
+      .section-title { font-family: "Microsoft YaHei", "SimHei", Arial, sans-serif; font-size: 24px; font-weight: 700; fill: #1e293b; }
+      .node-text { font-family: "Microsoft YaHei", "SimHei", Arial, sans-serif; font-size: 18px; font-weight: 600; fill: #1e293b; }
+      .small-text { font-family: "Microsoft YaHei", "SimHei", Arial, sans-serif; font-size: 15px; fill: #64748b; }
+      .line { stroke: #64748b; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+      .panel { fill: rgba(255,255,255,0.88); stroke: #dbe3ef; stroke-width: 1.5; rx: 28; filter: url(#shadow); }
+      .node { stroke-width: 2.5; rx: 18; filter: url(#shadow); }
+      .data { fill: #ffffff; stroke: #94a3b8; }
+      .model { fill: #eff6ff; stroke: #2563eb; }
+      .eval { fill: #f0fdf4; stroke: #16a34a; }
+      .final { fill: #fff7ed; stroke: #f97316; }
+      .accent-blue { fill: #2563eb; }
+      .accent-green { fill: #16a34a; }
+    </style>
+  </defs>
+
+  <rect width="1400" height="900" fill="url(#bg)"/>
+
+  <text x="700" y="66" text-anchor="middle" class="title">实验九整体流程图</text>
+  <text x="700" y="100" text-anchor="middle" class="sub">Contriever 复现实验与自建搜索对比实验</text>
+
+  <!-- Panel 1 -->
+  <rect x="70" y="145" width="1260" height="285" class="panel"/>
+  <circle cx="112" cy="188" r="9" class="accent-blue"/>
+  <text x="135" y="197" class="section-title">一、BEIR 数据集复现实验</text>
+
+  <rect x="130" y="250" width="185" height="72" class="node data"/>
+  <text x="222.5" y="281" text-anchor="middle" class="node-text">准备 BEIR</text>
+  <text x="222.5" y="305" text-anchor="middle" class="small-text">公开评测数据</text>
+
+  <rect x="395" y="250" width="205" height="72" class="node data"/>
+  <text x="497.5" y="281" text-anchor="middle" class="node-text">加载数据文件</text>
+  <text x="497.5" y="305" text-anchor="middle" class="small-text">corpus / queries / qrels</text>
+
+  <rect x="680" y="250" width="190" height="72" class="node model"/>
+  <text x="775" y="281" text-anchor="middle" class="node-text">Contriever 推理</text>
+  <text x="775" y="305" text-anchor="middle" class="small-text">编码并生成排序</text>
+
+  <rect x="950" y="250" width="185" height="72" class="node eval"/>
+  <text x="1042.5" y="281" text-anchor="middle" class="node-text">计算指标</text>
+  <text x="1042.5" y="305" text-anchor="middle" class="small-text">nDCG@10 / Recall@100</text>
+
+  <rect x="1135" y="350" width="150" height="52" class="node final"/>
+  <text x="1210" y="383" text-anchor="middle" class="node-text">汇总结果</text>
+
+  <path d="M 315 286 L 395 286" class="line"/>
+  <path d="M 600 286 L 680 286" class="line"/>
+  <path d="M 870 286 L 950 286" class="line"/>
+  <path d="M 1042 322 C 1042 374, 1085 376, 1135 376" class="line"/>
+
+  <!-- Panel 2 -->
+  <rect x="70" y="480" width="1260" height="340" class="panel"/>
+  <circle cx="112" cy="523" r="9" class="accent-green"/>
+  <text x="135" y="532" class="section-title">二、自建搜索排序对比实验</text>
+
+  <rect x="120" y="595" width="170" height="72" class="node data"/>
+  <text x="205" y="626" text-anchor="middle" class="node-text">自建网页数据</text>
+  <text x="205" y="650" text-anchor="middle" class="small-text">苏大计算机官网</text>
+
+  <rect x="360" y="595" width="155" height="72" class="node data"/>
+  <text x="437.5" y="626" text-anchor="middle" class="node-text">设计 Query</text>
+  <text x="437.5" y="650" text-anchor="middle" class="small-text">10 个查询</text>
+
+  <rect x="585" y="595" width="165" height="72" class="node model"/>
+  <text x="667.5" y="626" text-anchor="middle" class="node-text">VSM 检索</text>
+  <text x="667.5" y="650" text-anchor="middle" class="small-text">返回 Top 50</text>
+
+  <rect x="820" y="595" width="190" height="72" class="node data"/>
+  <text x="915" y="626" text-anchor="middle" class="node-text">人工标注</text>
+  <text x="915" y="650" text-anchor="middle" class="small-text">随机打乱后评分</text>
+
+  <rect x="1065" y="548" width="180" height="64" class="node model"/>
+  <text x="1155" y="574" text-anchor="middle" class="node-text">Contriever</text>
+  <text x="1155" y="596" text-anchor="middle" class="small-text">重排序</text>
+
+  <rect x="1065" y="682" width="180" height="64" class="node eval"/>
+  <text x="1155" y="708" text-anchor="middle" class="node-text">统一评价</text>
+  <text x="1155" y="730" text-anchor="middle" class="small-text">NDCG@5/10/20</text>
+
+  <rect x="610" y="730" width="210" height="62" class="node final"/>
+  <text x="715" y="756" text-anchor="middle" class="node-text">对比与分析</text>
+  <text x="715" y="778" text-anchor="middle" class="small-text">说明两种方法效果</text>
+
+  <path d="M 290 631 L 360 631" class="line"/>
+  <path d="M 515 631 L 585 631" class="line"/>
+  <path d="M 750 631 L 820 631" class="line"/>
+  <path d="M 1010 622 C 1030 600, 1040 580, 1065 580" class="line"/>
+  <path d="M 1010 640 C 1030 674, 1040 714, 1065 714" class="line"/>
+  <path d="M 1065 714 C 965 765, 895 761, 820 761" class="line"/>
+
+  <rect x="100" y="842" width="1200" height="1.5" fill="#cbd5e1"/>
+  <text x="700" y="872" text-anchor="middle" class="small-text">核心思路：先完成标准数据集复现，再在自建数据上进行 VSM 与 Contriever 的公平对比。</text>
+</svg>

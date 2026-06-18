@@ -1,0 +1,36 @@
+# 算法：UTF-8 字符串分字（Split Character）
+# 输入：原始字节流 (Byte Stream)
+# 输出：带分隔符 / 的字符串
+
+函数 SplitCharacters(数据流 data):
+    初始化 指针 i = 0
+    初始化 结果字符串 result = ""
+    
+    当 i < 数据流的长度 时:
+        获取当前字节 b = data[i]
+
+        # 逻辑判断：这个字符占几个字节？
+        变量 step = 0
+
+        如果 (b & 0x80) == 0:          # 二进制 0xxxxxxx
+            step = 1                  # 英文/半角符号，占1字节
+        否则如果 (b & 0xE0) == 0xC0:   # 二进制 110xxxxx
+            step = 2                  # 占2字节
+        否则如果 (b & 0xF0) == 0xE0:   # 二进制 1110xxxx (最常见汉字)
+            step = 3                  # 占3字节
+        否则如果 (b & 0xF8) == 0xF0:   # 二进制 11110xxx
+            step = 4                  # 占4字节
+        否则:
+            step = 1                  # 容错处理
+
+        # 提取这 step 个字节作为一个完整的“字”
+        完整字符 = data[i 到 i + step - 1]
+        
+        # 将字符加入结果，并附带分隔符
+        将 完整字符 放入 result
+        将 "/" 放入 result
+
+        # 【关键】将指针向后跳跃对应的字节数
+        i = i + step
+
+    返回 result

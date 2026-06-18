@@ -1,0 +1,1243 @@
+{
+  "filename": "29544_list.txt",
+  "title": "专任教师",
+  "sentences": [
+    {
+      "sentence": "专任教师",
+      "tokens": [
+        "专任教师"
+      ]
+    },
+    {
+      "sentence": "中文",
+      "tokens": [
+        "中文"
+      ]
+    },
+    {
+      "sentence": "English",
+      "tokens": [
+        "English"
+      ]
+    },
+    {
+      "sentence": "网站首页",
+      "tokens": [
+        "网站",
+        "首页"
+      ]
+    },
+    {
+      "sentence": "学院概况",
+      "tokens": [
+        "学院",
+        "概况"
+      ]
+    },
+    {
+      "sentence": "学院简介",
+      "tokens": [
+        "学院",
+        "简介"
+      ]
+    },
+    {
+      "sentence": "历史沿革",
+      "tokens": [
+        "历史沿革"
+      ]
+    },
+    {
+      "sentence": "现任领导",
+      "tokens": [
+        "现任",
+        "领导"
+      ]
+    },
+    {
+      "sentence": "机构设置",
+      "tokens": [
+        "机构",
+        "设置"
+      ]
+    },
+    {
+      "sentence": "办学资源",
+      "tokens": [
+        "办学",
+        "资源"
+      ]
+    },
+    {
+      "sentence": "学科情况",
+      "tokens": [
+        "学科",
+        "情况"
+      ]
+    },
+    {
+      "sentence": "联系方式",
+      "tokens": [
+        "联系方式"
+      ]
+    },
+    {
+      "sentence": "师生意见箱",
+      "tokens": [
+        "师生",
+        "意见箱"
+      ]
+    },
+    {
+      "sentence": "师资中心",
+      "tokens": [
+        "师资",
+        "中心"
+      ]
+    },
+    {
+      "sentence": "师资概况",
+      "tokens": [
+        "师资",
+        "概况"
+      ]
+    },
+    {
+      "sentence": "教职工名单",
+      "tokens": [
+        "教职工",
+        "名单"
+      ]
+    },
+    {
+      "sentence": "导师简介",
+      "tokens": [
+        "导师",
+        "简介"
+      ]
+    },
+    {
+      "sentence": "兼职师资",
+      "tokens": [
+        "兼职",
+        "师资"
+      ]
+    },
+    {
+      "sentence": "科学研究",
+      "tokens": [
+        "科学研究"
+      ]
+    },
+    {
+      "sentence": "研究中心",
+      "tokens": [
+        "研究",
+        "中心"
+      ]
+    },
+    {
+      "sentence": "科研机构",
+      "tokens": [
+        "科研机构"
+      ]
+    },
+    {
+      "sentence": "科研项目",
+      "tokens": [
+        "科研项目"
+      ]
+    },
+    {
+      "sentence": "科研论文",
+      "tokens": [
+        "科研",
+        "论文"
+      ]
+    },
+    {
+      "sentence": "知识产权",
+      "tokens": [
+        "知识产权"
+      ]
+    },
+    {
+      "sentence": "科研政策",
+      "tokens": [
+        "科研",
+        "政策"
+      ]
+    },
+    {
+      "sentence": "人才培养",
+      "tokens": [
+        "人才培养"
+      ]
+    },
+    {
+      "sentence": "审核评估专题",
+      "tokens": [
+        "审核",
+        "评估",
+        "专题"
+      ]
+    },
+    {
+      "sentence": "博士生",
+      "tokens": [
+        "博士生"
+      ]
+    },
+    {
+      "sentence": "硕士生",
+      "tokens": [
+        "硕士生"
+      ]
+    },
+    {
+      "sentence": "本科生",
+      "tokens": [
+        "本科生"
+      ]
+    },
+    {
+      "sentence": "图灵班",
+      "tokens": [
+        "图灵",
+        "班"
+      ]
+    },
+    {
+      "sentence": "图灵讲堂",
+      "tokens": [
+        "图灵",
+        "讲堂"
+      ]
+    },
+    {
+      "sentence": "卓越工程师班",
+      "tokens": [
+        "卓越",
+        "工程师",
+        "班"
+      ]
+    },
+    {
+      "sentence": "国际交流",
+      "tokens": [
+        "国际交流"
+      ]
+    },
+    {
+      "sentence": "党群工作",
+      "tokens": [
+        "党群",
+        "工作"
+      ]
+    },
+    {
+      "sentence": "学院党委",
+      "tokens": [
+        "学院",
+        "党委"
+      ]
+    },
+    {
+      "sentence": "基层组织",
+      "tokens": [
+        "基层组织"
+      ]
+    },
+    {
+      "sentence": "分党校工作",
+      "tokens": [
+        "分",
+        "党校",
+        "工作"
+      ]
+    },
+    {
+      "sentence": "发展工作",
+      "tokens": [
+        "发展",
+        "工作"
+      ]
+    },
+    {
+      "sentence": "关工委工作",
+      "tokens": [
+        "关工委",
+        "工作"
+      ]
+    },
+    {
+      "sentence": "规章制度",
+      "tokens": [
+        "规章制度"
+      ]
+    },
+    {
+      "sentence": "专题活动",
+      "tokens": [
+        "专题",
+        "活动"
+      ]
+    },
+    {
+      "sentence": "学习园地",
+      "tokens": [
+        "学习",
+        "园地"
+      ]
+    },
+    {
+      "sentence": "全省党建工作样板支部...",
+      "tokens": [
+        "全省",
+        "党建",
+        "工作",
+        "样板",
+        "支部"
+      ]
+    },
+    {
+      "sentence": "苏州大学教师党支部书...",
+      "tokens": [
+        "苏州大学",
+        "教师",
+        "党支部",
+        "书"
+      ]
+    },
+    {
+      "sentence": "工会工作",
+      "tokens": [
+        "工会工作"
+      ]
+    },
+    {
+      "sentence": "校级样板支部建设",
+      "tokens": [
+        "校级",
+        "样板",
+        "支部",
+        "建设"
+      ]
+    },
+    {
+      "sentence": "学生工作",
+      "tokens": [
+        "学生",
+        "工作"
+      ]
+    },
+    {
+      "sentence": "学生科创",
+      "tokens": [
+        "学生",
+        "科创"
+      ]
+    },
+    {
+      "sentence": "工作队伍",
+      "tokens": [
+        "工作",
+        "队伍"
+      ]
+    },
+    {
+      "sentence": "学工通知",
+      "tokens": [
+        "学工",
+        "通知"
+      ]
+    },
+    {
+      "sentence": "学工新闻",
+      "tokens": [
+        "学工",
+        "新闻"
+      ]
+    },
+    {
+      "sentence": "规章制度",
+      "tokens": [
+        "规章制度"
+      ]
+    },
+    {
+      "sentence": "志愿服务",
+      "tokens": [
+        "志愿",
+        "服务"
+      ]
+    },
+    {
+      "sentence": "学生组织",
+      "tokens": [
+        "学生",
+        "组织"
+      ]
+    },
+    {
+      "sentence": "勤工助学",
+      "tokens": [
+        "勤工助学"
+      ]
+    },
+    {
+      "sentence": "心理健康",
+      "tokens": [
+        "心理健康"
+      ]
+    },
+    {
+      "sentence": "就业创业",
+      "tokens": [
+        "就业",
+        "创业"
+      ]
+    },
+    {
+      "sentence": "成长陪伴",
+      "tokens": [
+        "成长",
+        "陪伴"
+      ]
+    },
+    {
+      "sentence": "家校平台",
+      "tokens": [
+        "家校",
+        "平台"
+      ]
+    },
+    {
+      "sentence": "合作交流",
+      "tokens": [
+        "合作",
+        "交流"
+      ]
+    },
+    {
+      "sentence": "校企合作与交流",
+      "tokens": [
+        "校企",
+        "合作",
+        "交流"
+      ]
+    },
+    {
+      "sentence": "国际合作与交流",
+      "tokens": [
+        "国际",
+        "合作",
+        "交流"
+      ]
+    },
+    {
+      "sentence": "保密学院",
+      "tokens": [
+        "保密",
+        "学院"
+      ]
+    },
+    {
+      "sentence": "学院简介",
+      "tokens": [
+        "学院",
+        "简介"
+      ]
+    },
+    {
+      "sentence": "保密培训",
+      "tokens": [
+        "保密",
+        "培训"
+      ]
+    },
+    {
+      "sentence": "保密研究",
+      "tokens": [
+        "保密",
+        "研究"
+      ]
+    },
+    {
+      "sentence": "继续教育",
+      "tokens": [
+        "继续",
+        "教育"
+      ]
+    },
+    {
+      "sentence": "成教工作",
+      "tokens": [
+        "成教",
+        "工作"
+      ]
+    },
+    {
+      "sentence": "自考工作",
+      "tokens": [
+        "自考",
+        "工作"
+      ]
+    },
+    {
+      "sentence": "培训工作",
+      "tokens": [
+        "培训",
+        "工作"
+      ]
+    },
+    {
+      "sentence": "留学项目",
+      "tokens": [
+        "留学",
+        "项目"
+      ]
+    },
+    {
+      "sentence": "在线课程",
+      "tokens": [
+        "在线",
+        "课程"
+      ]
+    },
+    {
+      "sentence": "校友工作",
+      "tokens": [
+        "校友",
+        "工作"
+      ]
+    },
+    {
+      "sentence": "校友服务",
+      "tokens": [
+        "校友",
+        "服务"
+      ]
+    },
+    {
+      "sentence": "毕业校友录",
+      "tokens": [
+        "毕业",
+        "校友录"
+      ]
+    },
+    {
+      "sentence": "校友活动",
+      "tokens": [
+        "校友",
+        "活动"
+      ]
+    },
+    {
+      "sentence": "校友会",
+      "tokens": [
+        "校友会"
+      ]
+    },
+    {
+      "sentence": "师资中心",
+      "tokens": [
+        "师资",
+        "中心"
+      ]
+    },
+    {
+      "sentence": "师资概况",
+      "tokens": [
+        "师资",
+        "概况"
+      ]
+    },
+    {
+      "sentence": "教职工名单",
+      "tokens": [
+        "教职工",
+        "名单"
+      ]
+    },
+    {
+      "sentence": "专任教师",
+      "tokens": [
+        "专任教师"
+      ]
+    },
+    {
+      "sentence": "实验室人员",
+      "tokens": [
+        "实验室",
+        "人员"
+      ]
+    },
+    {
+      "sentence": "行政办公室",
+      "tokens": [
+        "行政",
+        "办公室"
+      ]
+    },
+    {
+      "sentence": "导师简介",
+      "tokens": [
+        "导师",
+        "简介"
+      ]
+    },
+    {
+      "sentence": "兼职师资",
+      "tokens": [
+        "兼职",
+        "师资"
+      ]
+    },
+    {
+      "sentence": "专任教师",
+      "tokens": [
+        "专任教师"
+      ]
+    },
+    {
+      "sentence": "首页",
+      "tokens": [
+        "首页"
+      ]
+    },
+    {
+      "sentence": "师资中心",
+      "tokens": [
+        "师资",
+        "中心"
+      ]
+    },
+    {
+      "sentence": "教职工名单",
+      "tokens": [
+        "教职工",
+        "名单"
+      ]
+    },
+    {
+      "sentence": "专任教师",
+      "tokens": [
+        "专任教师"
+      ]
+    },
+    {
+      "sentence": "字母检索：",
+      "tokens": [
+        "字母",
+        "检索"
+      ]
+    },
+    {
+      "sentence": "全部",
+      "tokens": [
+        "全部"
+      ]
+    },
+    {
+      "sentence": "崔爽",
+      "tokens": [
+        "崔爽"
+      ]
+    },
+    {
+      "sentence": "晁平复",
+      "tokens": [
+        "晁",
+        "平复"
+      ]
+    },
+    {
+      "sentence": "曹敏",
+      "tokens": [
+        "曹敏"
+      ]
+    },
+    {
+      "sentence": "曹自强",
+      "tokens": [
+        "曹",
+        "自强"
+      ]
+    },
+    {
+      "sentence": "程宝雷",
+      "tokens": [
+        "程宝雷"
+      ]
+    },
+    {
+      "sentence": "蔡蔚然",
+      "tokens": [
+        "蔡",
+        "蔚然"
+      ]
+    },
+    {
+      "sentence": "陈伟",
+      "tokens": [
+        "陈伟"
+      ]
+    },
+    {
+      "sentence": "陈冬火",
+      "tokens": [
+        "陈冬火"
+      ]
+    },
+    {
+      "sentence": "陈宁",
+      "tokens": [
+        "陈宁"
+      ]
+    },
+    {
+      "sentence": "陈文亮",
+      "tokens": [
+        "陈文亮"
+      ]
+    },
+    {
+      "sentence": "陈茜",
+      "tokens": [
+        "陈茜"
+      ]
+    },
+    {
+      "sentence": "陈越",
+      "tokens": [
+        "陈越"
+      ]
+    },
+    {
+      "sentence": "杜扬",
+      "tokens": [
+        "杜扬"
+      ]
+    },
+    {
+      "sentence": "段湘煜",
+      "tokens": [
+        "段湘煜"
+      ]
+    },
+    {
+      "sentence": "邓滔",
+      "tokens": [
+        "邓滔"
+      ]
+    },
+    {
+      "sentence": "付国宏",
+      "tokens": [
+        "付国宏"
+      ]
+    },
+    {
+      "sentence": "冯思为",
+      "tokens": [
+        "冯思为"
+      ]
+    },
+    {
+      "sentence": "房俊华",
+      "tokens": [
+        "房俊华"
+      ]
+    },
+    {
+      "sentence": "樊佳庆",
+      "tokens": [
+        "樊佳庆"
+      ]
+    },
+    {
+      "sentence": "樊建席",
+      "tokens": [
+        "樊建",
+        "席"
+      ]
+    },
+    {
+      "sentence": "谷飞",
+      "tokens": [
+        "谷飞"
+      ]
+    },
+    {
+      "sentence": "贡正仙",
+      "tokens": [
+        "贡正仙"
+      ]
+    },
+    {
+      "sentence": "高国举",
+      "tokens": [
+        "高国举"
+      ]
+    },
+    {
+      "sentence": "高捷",
+      "tokens": [
+        "高捷"
+      ]
+    },
+    {
+      "sentence": "龚晨",
+      "tokens": [
+        "龚晨"
+      ]
+    },
+    {
+      "sentence": "何红亮",
+      "tokens": [
+        "何红亮"
+      ]
+    },
+    {
+      "sentence": "洪宇",
+      "tokens": [
+        "洪宇"
+      ]
+    },
+    {
+      "sentence": "韩冬",
+      "tokens": [
+        "韩冬"
+      ]
+    },
+    {
+      "sentence": "黄河",
+      "tokens": [
+        "黄河"
+      ]
+    },
+    {
+      "sentence": "姜小峰",
+      "tokens": [
+        "姜小峰"
+      ]
+    },
+    {
+      "sentence": "季怡",
+      "tokens": [
+        "季怡"
+      ]
+    },
+    {
+      "sentence": "贾俊铖",
+      "tokens": [
+        "贾俊铖"
+      ]
+    },
+    {
+      "sentence": "孔芳",
+      "tokens": [
+        "孔芳"
+      ]
+    },
+    {
+      "sentence": "刘全",
+      "tokens": [
+        "刘全"
+      ]
+    },
+    {
+      "sentence": "刘力",
+      "tokens": [
+        "刘力"
+      ]
+    },
+    {
+      "sentence": "刘安",
+      "tokens": [
+        "刘安"
+      ]
+    },
+    {
+      "sentence": "刘晓升",
+      "tokens": [
+        "刘晓升"
+      ]
+    },
+    {
+      "sentence": "刘纯平",
+      "tokens": [
+        "刘",
+        "纯平"
+      ]
+    },
+    {
+      "sentence": "吕强",
+      "tokens": [
+        "吕强"
+      ]
+    },
+    {
+      "sentence": "李俊涛",
+      "tokens": [
+        "李俊",
+        "涛"
+      ]
+    },
+    {
+      "sentence": "李军辉",
+      "tokens": [
+        "李军辉"
+      ]
+    },
+    {
+      "sentence": "李凡长",
+      "tokens": [
+        "李凡长"
+      ]
+    },
+    {
+      "sentence": "李培峰",
+      "tokens": [
+        "李培峰"
+      ]
+    },
+    {
+      "sentence": "李寿山",
+      "tokens": [
+        "李",
+        "寿山"
+      ]
+    },
+    {
+      "sentence": "李明翰",
+      "tokens": [
+        "李明翰"
+      ]
+    },
+    {
+      "sentence": "李正华",
+      "tokens": [
+        "李正华"
+      ]
+    },
+    {
+      "sentence": "李蓥",
+      "tokens": [
+        "李蓥"
+      ]
+    },
+    {
+      "sentence": "梁合兰",
+      "tokens": [
+        "梁合兰"
+      ]
+    },
+    {
+      "sentence": "罗喜召",
+      "tokens": [
+        "罗喜召"
+      ]
+    },
+    {
+      "sentence": "罗路尧",
+      "tokens": [
+        "罗路尧"
+      ]
+    },
+    {
+      "sentence": "朴明浩",
+      "tokens": [
+        "朴明浩"
+      ]
+    },
+    {
+      "sentence": "权丽君",
+      "tokens": [
+        "权丽君"
+      ]
+    },
+    {
+      "sentence": "钱忠",
+      "tokens": [
+        "钱忠"
+      ]
+    },
+    {
+      "sentence": "钱龙华",
+      "tokens": [
+        "钱",
+        "龙华"
+      ]
+    },
+    {
+      "sentence": "骞微著",
+      "tokens": [
+        "骞",
+        "微著"
+      ]
+    },
+    {
+      "sentence": "孙铭杰",
+      "tokens": [
+        "孙铭杰"
+      ]
+    },
+    {
+      "sentence": "汤健智",
+      "tokens": [
+        "汤健智"
+      ]
+    },
+    {
+      "sentence": "吴庭芳",
+      "tokens": [
+        "吴庭芳"
+      ]
+    },
+    {
+      "sentence": "吴锦辉",
+      "tokens": [
+        "吴锦辉"
+      ]
+    },
+    {
+      "sentence": "汪磊",
+      "tokens": [
+        "汪磊"
+      ]
+    },
+    {
+      "sentence": "汪笑宇",
+      "tokens": [
+        "汪笑宇"
+      ]
+    },
+    {
+      "sentence": "王中卿",
+      "tokens": [
+        "王中卿"
+      ]
+    },
+    {
+      "sentence": "王伟行",
+      "tokens": [
+        "王伟行"
+      ]
+    },
+    {
+      "sentence": "王宜怀",
+      "tokens": [
+        "王宜怀"
+      ]
+    },
+    {
+      "sentence": "王岩",
+      "tokens": [
+        "王岩"
+      ]
+    },
+    {
+      "sentence": "王晶晶",
+      "tokens": [
+        "王",
+        "晶晶"
+      ]
+    },
+    {
+      "sentence": "王竞舟",
+      "tokens": [
+        "王",
+        "竞舟"
+      ]
+    },
+    {
+      "sentence": "王红玲",
+      "tokens": [
+        "王红玲"
+      ]
+    },
+    {
+      "sentence": "王辉",
+      "tokens": [
+        "王辉"
+      ]
+    },
+    {
+      "sentence": "王邦军",
+      "tokens": [
+        "王邦军"
+      ]
+    },
+    {
+      "sentence": "夏文文",
+      "tokens": [
+        "夏",
+        "文文"
+      ]
+    },
+    {
+      "sentence": "许佳捷",
+      "tokens": [
+        "许佳捷"
+      ]
+    },
+    {
+      "sentence": "姚望舒",
+      "tokens": [
+        "姚望",
+        "舒"
+      ]
+    },
+    {
+      "sentence": "杨哲",
+      "tokens": [
+        "杨哲"
+      ]
+    },
+    {
+      "sentence": "杨壮",
+      "tokens": [
+        "杨壮"
+      ]
+    },
+    {
+      "sentence": "杨璐",
+      "tokens": [
+        "杨璐"
+      ]
+    },
+    {
+      "sentence": "周国栋",
+      "tokens": [
+        "周国栋"
+      ]
+    },
+    {
+      "sentence": "周经亚",
+      "tokens": [
+        "周经亚"
+      ]
+    },
+    {
+      "sentence": "张可",
+      "tokens": [
+        "张可"
+      ]
+    },
+    {
+      "sentence": "张妍",
+      "tokens": [
+        "张妍"
+      ]
+    },
+    {
+      "sentence": "张晨",
+      "tokens": [
+        "张晨"
+      ]
+    },
+    {
+      "sentence": "张栋",
+      "tokens": [
+        "张栋"
+      ]
+    },
+    {
+      "sentence": "张玉华",
+      "tokens": [
+        "张玉华"
+      ]
+    },
+    {
+      "sentence": "张莉",
+      "tokens": [
+        "张莉"
+      ]
+    },
+    {
+      "sentence": "朱巧明",
+      "tokens": [
+        "朱巧明"
+      ]
+    },
+    {
+      "sentence": "朱斐",
+      "tokens": [
+        "朱斐"
+      ]
+    },
+    {
+      "sentence": "朱晓旭",
+      "tokens": [
+        "朱晓旭"
+      ]
+    },
+    {
+      "sentence": "章晓芳",
+      "tokens": [
+        "章晓芳"
+      ]
+    },
+    {
+      "sentence": "赵朋朋",
+      "tokens": [
+        "赵朋朋"
+      ]
+    },
+    {
+      "sentence": "赵雷",
+      "tokens": [
+        "赵雷"
+      ]
+    },
+    {
+      "sentence": "郑朝晖",
+      "tokens": [
+        "郑",
+        "朝晖"
+      ]
+    },
+    {
+      "sentence": "钟宝江",
+      "tokens": [
+        "钟宝江"
+      ]
+    },
+    {
+      "sentence": "联系方式：0512-65113107",
+      "tokens": [
+        "联系方式",
+        "0512"
+      ]
+    },
+    {
+      "sentence": "联系地址：苏州市干将东路333号",
+      "tokens": [
+        "联系地址",
+        "苏州市",
+        "干将",
+        "东路",
+        "333",
+        "号"
+      ]
+    },
+    {
+      "sentence": "邮编：215008",
+      "tokens": [
+        "邮编"
+      ]
+    },
+    {
+      "sentence": "院长信箱：scst@suda.edu.cn",
+      "tokens": [
+        "院长",
+        "信箱",
+        "scst",
+        "suda",
+        "edu"
+      ]
+    }
+  ]
+}

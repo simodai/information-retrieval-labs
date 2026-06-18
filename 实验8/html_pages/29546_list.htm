@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="zh-CN"  class="webplus-list"  >
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta name="render" content="webkit" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+		<title>行政办公室</title>
+		
+<link type="text/css" href="/_css/_system/system.css" rel="stylesheet"/>
+<link type="text/css" href="/_js/_portletPlugs/sudyNavi/css/sudyNav.css" rel="stylesheet" />
+<link type="text/css" href="/_js/_portletPlugs/datepicker/css/datepicker.css" rel="stylesheet" />
+<link type="text/css" href="/_js/_portletPlugs/simpleNews/css/simplenews.css" rel="stylesheet" />
+
+<script language="javascript" src="/_js/sudy-jquery-autoload.js" jquery-src="/_js/jquery-2.x.min.js" sudy-wp-context="" sudy-wp-siteId="289"></script>
+<script language="javascript" src="/_js/jquery-migrate.min.js"></script>
+<script language="javascript" src="/_js2/loadStyle.js" sys-path="/_upload/site/1/style/1/1.css"  site-path="/_upload/site/01/21/289/style/282/282.css" ></script>
+<script language="javascript" src="/_js2/grayscale.js"   ></script>
+<script language="javascript" src="/_js/jquery.sudy.wp.visitcount.js"></script>
+<script type="text/javascript" src="/_js/_portletPlugs/sudyNavi/jquery.sudyNav.js"></script>
+<script type="text/javascript" src="/_js/_portletPlugs/datepicker/js/jquery.datepicker.js"></script>
+<script type="text/javascript" src="/_js/_portletPlugs/datepicker/js/datepicker_lang_HK.js"></script>
+<link rel="stylesheet" href="/_upload/tpl/04/5d/1117/template1117/static/css/bootstrap.min.css" />
+		<link rel="stylesheet" href="/_upload/tpl/04/5d/1117/template1117/static/css/base.css" />
+		<link rel="stylesheet" href="/_upload/tpl/04/5d/1117/template1117/static/css/style.css" />
+		<link rel="stylesheet" href="/_upload/tpl/04/5d/1117/template1117/static/css/pagination.css" />
+		
+	</head>
+	<body>
+		<!-- Common Header -->
+		<header class="outer header">
+			<div class="inner">
+				<div class="container">
+					<div class="header-bar">
+						<div class="header-search">
+							<a href="javascript:void(0)" title="搜索" onclick="searchShow()">
+								<i>
+									<img src="/_upload/tpl/04/5d/1117/template1117/static/img/icon/icon_search.png" alt="搜索" />
+								</i>
+							</a>
+							<div class="search-box" frag="窗口51" portletmode="search" style="display: none">
+    <div class="wp_search">
+        <table>
+            <tr>
+                <td height="25px">
+                    <input id="keyword" name="keyword" style="width: 150px" class="keyword" type="text" value="请输入关键字" onfocus="if (this.value === '请输入关键字') { this.value = ''; }"
+                           onblur="if (this.value === '') { this.value = '请输入关键字'; }" onkeydown="return onKeyEvent(event);"/>
+                </td>
+                <td>
+					<input type="hidden" id="securl" value="/_web/_search/api/search/new.rst?locale=zh_CN&request_locale=zh_CN&context=&_p=YXM9Mjg5JnQ9MTExNyZkPTU0ODkmcD0yJmY9MTEyNDkmbT1TTiZ8Ym5uQ29sdW1uVmlydHVhbE5hbWU9MTEyNDkm"/>
+                    <input name="btnsearch" class="search" type="submit" value="" onclick="checkValues();"/>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+<script>
+    function onKeyEvent(event){
+        if (event.keyCode != '13') {
+            return;
+        }
+        checkValues();
+    }
+    function checkValues(){
+		var url = $("#securl").val();
+        var keyword = $("input[name='keyword']").val();
+		if (keyword === '请输入关键字') {
+			keyword = ''; 
+		}
+		if (keyword !== '') {
+			keyword = encodeURI(encodeURI(keyword));
+			url = url + "&keyword=" + keyword;
+		}
+        window.open(url);
+    }
+</script></div>
+						</div>
+						<div class="header-link">
+							<span>
+								<a href="http://scst.suda.edu.cn/main.htm" title="中文" target="_blank">中文</a>
+							</span>
+							|
+							<span>
+								<a href="javascript:void(0)" title="English" target="_blank">English</a>
+							</span>
+						</div>
+					</div>
+					<div class="header-logo">
+						<a href="http://scst.suda.edu.cn/main.htm" title="苏州大学计算机科学与技术学院(软件学院)" target="_blank">
+							<img src="/_upload/tpl/04/5d/1117/template1117/static/img/header_logo.png" alt="苏州大学计算机科学与技术学院(软件学院)" />
+						</a>
+					</div>
+				</div>
+			</div>
+		</header>
+
+		<!-- Common Nav -->
+		<nav class="outer header-nav">
+			<div class="inner container" frag="窗口2">
+				<button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#nav" aria-expanded="false">
+					<span class="glyphicon glyphicon-menu-hamburger" aria-hidden="true"></span>
+				</button>
+				<div class="site-nav collapse navbar-collapse" id="nav">
+					
+					<ul class="nav navbar-nav">
+						
+						<li class="dropdown">
+							<a class="dropdown-toggle" href="http://scst.suda.edu.cn/main.htm" target="_self" title="网站首页" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown">网站首页</a>
+							
+						</li>
+						
+						<li class="dropdown">
+							<a class="dropdown-toggle" href="/11195/list.htm" target="_self" title="学院概况" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown">学院概况</a>
+							
+							<ul class="dropdown-menu">
+								
+								<li>
+									<a href="/11238/list.htm" target="_self" title="学院简介">学院简介</a>
+								</li>
+								
+								<li>
+									<a href="/11241/list.htm" target="_self" title="历史沿革">历史沿革</a>
+								</li>
+								
+								<li>
+									<a href="/11240/list.htm" target="_self" title="现任领导">现任领导</a>
+								</li>
+								
+								<li>
+									<a href="/11239/list.htm" target="_self" title="机构设置">机构设置</a>
+								</li>
+								
+								<li>
+									<a href="/11242/list.htm" target="_self" title="办学资源">办学资源</a>
+								</li>
+								
+								<li>
+									<a href="/xkqk/list.htm" target="_self" title="学科情况">学科情况</a>
+								</li>
+								
+								<li>
+									<a href="/11243/list.htm" target="_self" title="联系方式">联系方式</a>
+								</li>
+								
+								<li>
+									<a href="/ssyjx/list.htm" target="_self" title="师生意见箱">师生意见箱</a>
+								</li>
+								
+							</ul>
+							
+						</li>
+						
+						<li class="dropdown">
+							<a class="dropdown-toggle" href="/11197/list.htm" target="_self" title="师资中心" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown">师资中心</a>
+							
+							<ul class="dropdown-menu">
+								
+								<li>
+									<a href="/11248/list.htm" target="_self" title="师资概况">师资概况</a>
+								</li>
+								
+								<li>
+									<a href="/11249/list.htm" target="_self" title=" 教职工名单"> 教职工名单</a>
+								</li>
+								
+								<li>
+									<a href="/11250/list.htm" target="_self" title=" 导师简介"> 导师简介</a>
+								</li>
+								
+								<li>
+									<a href="/11251/list.htm" target="_self" title=" 兼职师资"> 兼职师资</a>
+								</li>
+								
+							</ul>
+							
+						</li>
+						
+						<li class="dropdown">
+							<a class="dropdown-toggle" href="/11198/list.htm" target="_self" title=" 科学研究" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown"> 科学研究</a>
+							
+							<ul class="dropdown-menu">
+								
+								<li>
+									<a href="/yjzx/list.htm" target="_self" title="研究中心">研究中心</a>
+								</li>
+								
+								<li>
+									<a href="/11253/list.htm" target="_self" title=" 科研机构"> 科研机构</a>
+								</li>
+								
+								<li>
+									<a href="/11254/list.htm" target="_self" title=" 科研项目"> 科研项目</a>
+								</li>
+								
+								<li>
+									<a href="/11255/list.htm" target="_self" title=" 科研论文"> 科研论文</a>
+								</li>
+								
+								<li>
+									<a href="/11256/list.htm" target="_self" title="知识产权">知识产权</a>
+								</li>
+								
+								<li>
+									<a href="/11257/list.htm" target="_self" title=" 科研政策"> 科研政策</a>
+								</li>
+								
+							</ul>
+							
+						</li>
+						
+						<li class="dropdown">
+							<a class="dropdown-toggle" href="/11199/list.htm" target="_self" title="人才培养" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown">人才培养</a>
+							
+							<ul class="dropdown-menu">
+								
+								<li>
+									<a href="/shpgzt/list.htm" target="_self" title="审核评估专题">审核评估专题</a>
+								</li>
+								
+								<li>
+									<a href="/11229/list.htm" target="_self" title="博士生">博士生</a>
+								</li>
+								
+								<li>
+									<a href="/11230/list.htm" target="_self" title=" 硕士生"> 硕士生</a>
+								</li>
+								
+								<li>
+									<a href="/11231/list.htm" target="_self" title=" 本科生"> 本科生</a>
+								</li>
+								
+								<li>
+									<a href="/11234/list.htm" target="_self" title=" 图灵班"> 图灵班</a>
+								</li>
+								
+								<li>
+									<a href="/tljt/list.htm" target="_self" title="图灵讲堂">图灵讲堂</a>
+								</li>
+								
+								<li>
+									<a href="/zygcsb/list.htm" target="_self" title="卓越工程师班">卓越工程师班</a>
+								</li>
+								
+								<li>
+									<a href="/gjjl/list.htm" target="_self" title="国际交流">国际交流</a>
+								</li>
+								
+							</ul>
+							
+						</li>
+						
+						<li class="dropdown">
+							<a class="dropdown-toggle" href="/11201/list.htm" target="_self" title="党群工作" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown">党群工作</a>
+							
+							<ul class="dropdown-menu">
+								
+								<li>
+									<a href="/xydw/list.htm" target="_self" title="学院党委">学院党委</a>
+								</li>
+								
+								<li>
+									<a href="/jczz/list.htm" target="_self" title="基层组织">基层组织</a>
+								</li>
+								
+								<li>
+									<a href="/fdxgz/list.htm" target="_self" title="分党校工作">分党校工作</a>
+								</li>
+								
+								<li>
+									<a href="/11264/list.htm" target="_self" title=" 发展工作"> 发展工作</a>
+								</li>
+								
+								<li>
+									<a href="/11265/list.htm" target="_self" title=" 关工委工作"> 关工委工作</a>
+								</li>
+								
+								<li>
+									<a href="/11260/list.htm" target="_self" title=" 规章制度"> 规章制度</a>
+								</li>
+								
+								<li>
+									<a href="/11262/list.htm" target="_self" title=" 专题活动"> 专题活动</a>
+								</li>
+								
+								<li>
+									<a href="/xxyd/list.htm" target="_self" title="学习园地">学习园地</a>
+								</li>
+								
+								<li>
+									<a href="/qsdjgzybzbcj/list.htm" target="_self" title="全省党建工作样板支部创建">全省党建工作样板支部...</a>
+								</li>
+								
+								<li>
+									<a href="/szdxjsdzbsjsfgzscj/list.htm" target="_self" title="苏州大学教师党支部书记示范工作室创建">苏州大学教师党支部书...</a>
+								</li>
+								
+								<li>
+									<a href="/ghgz/list.htm" target="_self" title="工会工作">工会工作</a>
+								</li>
+								
+								<li>
+									<a href="/xjybzbjsb/list.htm" target="_self" title="校级样板支部建设">校级样板支部建设</a>
+								</li>
+								
+							</ul>
+							
+						</li>
+						
+						<li class="dropdown">
+							<a class="dropdown-toggle" href="/11200/list.htm" target="_self" title="学生工作" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown">学生工作</a>
+							
+							<ul class="dropdown-menu">
+								
+								<li>
+									<a href="/xskc/list.htm" target="_self" title="学生科创">学生科创</a>
+								</li>
+								
+								<li>
+									<a href="/28212/list.htm" target="_self" title="工作队伍">工作队伍</a>
+								</li>
+								
+								<li>
+									<a href="/11275/list.htm" target="_self" title=" 学工通知"> 学工通知</a>
+								</li>
+								
+								<li>
+									<a href="/xgxw/list.htm" target="_self" title="学工新闻">学工新闻</a>
+								</li>
+								
+								<li>
+									<a href="/28213/list.htm" target="_self" title="规章制度">规章制度</a>
+								</li>
+								
+								<li>
+									<a href="/28216/list.htm" target="_self" title="志愿服务">志愿服务</a>
+								</li>
+								
+								<li>
+									<a href="/28218/list.htm" target="_self" title="学生组织">学生组织</a>
+								</li>
+								
+								<li>
+									<a href="/28219/list.htm" target="_self" title="勤工助学">勤工助学</a>
+								</li>
+								
+								<li>
+									<a href="/28220/list.htm" target="_self" title="心理健康">心理健康</a>
+								</li>
+								
+								<li>
+									<a href="/28221/list.htm" target="_self" title="就业创业">就业创业</a>
+								</li>
+								
+								<li>
+									<a href="/czpb/list.htm" target="_self" title="成长陪伴">成长陪伴</a>
+								</li>
+								
+								<li>
+									<a href="/jxpt/list.htm" target="_self" title="家校平台">家校平台</a>
+								</li>
+								
+							</ul>
+							
+						</li>
+						
+						<li class="dropdown">
+							<a class="dropdown-toggle" href="/xqhz/list.htm" target="_self" title="合作交流" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown">合作交流</a>
+							
+							<ul class="dropdown-menu">
+								
+								<li>
+									<a href="/xqhz_30719/list.htm" target="_self" title="校企合作与交流">校企合作与交流</a>
+								</li>
+								
+								<li>
+									<a href="/gjhzyjl/list.htm" target="_self" title="国际合作与交流">国际合作与交流</a>
+								</li>
+								
+							</ul>
+							
+						</li>
+						
+						<li class="dropdown">
+							<a class="dropdown-toggle" href="/bmxy/list.htm" target="_self" title="保密学院" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown">保密学院</a>
+							
+							<ul class="dropdown-menu">
+								
+								<li>
+									<a href="/xyjj/list.htm" target="_self" title="学院简介">学院简介</a>
+								</li>
+								
+								<li>
+									<a href="/bmpx/list.htm" target="_self" title="保密培训">保密培训</a>
+								</li>
+								
+								<li>
+									<a href="/bmyj/list.htm" target="_self" title="保密研究">保密研究</a>
+								</li>
+								
+							</ul>
+							
+						</li>
+						
+						<li class="dropdown">
+							<a class="dropdown-toggle" href="/11232/list.htm" target="_self" title="继续教育" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown">继续教育</a>
+							
+							<ul class="dropdown-menu">
+								
+								<li>
+									<a href="/28237/list.htm" target="_self" title="成教工作">成教工作</a>
+								</li>
+								
+								<li>
+									<a href="/28238/list.htm" target="_self" title="自考工作">自考工作</a>
+								</li>
+								
+								<li>
+									<a href="/28239/list.htm" target="_self" title="培训工作">培训工作</a>
+								</li>
+								
+								<li>
+									<a href="/28240/list.htm" target="_self" title="留学项目">留学项目</a>
+								</li>
+								
+								<li>
+									<a href="/zxkc/list.htm" target="_self" title="在线课程">在线课程</a>
+								</li>
+								
+							</ul>
+							
+						</li>
+						
+						<li class="dropdown">
+							<a class="dropdown-toggle" href="/xyfw/list.htm" target="_self" title="校友工作" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" data-hover="dropdown">校友工作</a>
+							
+							<ul class="dropdown-menu">
+								
+								<li>
+									<a href="/28241/list.htm" target="_self" title="校友服务">校友服务</a>
+								</li>
+								
+								<li>
+									<a href="/28243/list.htm" target="_self" title="毕业校友录">毕业校友录</a>
+								</li>
+								
+								<li>
+									<a href="/28244/list.htm" target="_self" title="校友活动">校友活动</a>
+								</li>
+								
+								<li>
+									<a href="/xyh/list.htm" target="_self" title="校友会">校友会</a>
+								</li>
+								
+							</ul>
+							
+						</li>
+						
+					</ul>
+					
+				</div>
+			</div>
+		</nav>
+
+		<script>
+			function searchShow() {
+        if ($(".search-box").hasClass("active")) {
+          $(".search-box").fadeOut();
+          $(".search-box").removeClass("active");
+        } else {
+          $(".search-box").addClass("active");
+          $(".search-box").fadeIn();
+        }
+      }
+		</script>
+
+		<section class="outer column-banner">
+			<div class="inner" frag="窗口3" portletmode="simpleColumnAttri">
+				<div class="column-img" style="background-image: url(/_upload/column/2b/bd/11197/picture.jpg)"></div>
+				<div class="banner-overlay"></div>
+			</div>
+		</section>
+
+		<!-- Column Content -->
+		<section class="outer column">
+			<div class="inner container">
+
+				<div class="row">
+					<div class="col-lg-3 col-md-3 col-sm-12 col-xs-12">
+						<div class="column-sidebar">
+							<div frag="窗口4" portletmode="simpleColumnAttri">
+								<div class="column-name">师资中心</div>
+							</div>
+							<div id="columnNav" class="" frag="窗口5" portletmode="simpleColumnList">
+								<div class="col-list">
+									
+									<ul>
+										
+										<li class="">
+											<a href="/11248/list.htm" title="师资概况">师资概况</a>
+											
+										</li>
+										
+										<li class="parent">
+											<a href="/11249/list.htm" title=" 教职工名单"> 教职工名单</a>
+											
+											<div class="col-sublist" id="subnavMenu">
+												<ul>
+													
+													<li class="">
+														<a href="/29544/list.htm" title="专任教师" target="_self">专任教师<span class="glyphicon glyphicon-menu-right"></span>
+														</a>
+														
+													</li>
+													
+													<li class="">
+														<a href="/29545/list.htm" title="实验室人员" target="_self">实验室人员<span class="glyphicon glyphicon-menu-right"></span>
+														</a>
+														
+													</li>
+													
+													<li class="selected">
+														<a href="/29546/list.htm" title="行政办公室" target="_self">行政办公室<span class="glyphicon glyphicon-menu-right"></span>
+														</a>
+														
+													</li>
+													
+												</ul>
+											</div>
+											
+										</li>
+										
+										<li class="">
+											<a href="/11250/list.htm" title=" 导师简介"> 导师简介</a>
+											
+										</li>
+										
+										<li class="">
+											<a href="/11251/list.htm" title=" 兼职师资"> 兼职师资</a>
+											
+										</li>
+										
+									</ul>
+									
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<style>
+						.column-teacher-list{
+							padding: 10px 15px;
+						}
+						.column-teacher-item {
+							padding: 18px 0 4px;
+							text-align: center;
+						}
+						.column-teacher-item img {
+							width: 180px;
+							height: 240px;
+						}
+						.column-teacher-item h3 {
+							margin-top: 4px;
+							font-size: 16px;
+							color: #0046a5;
+							line-height: 30px;
+						}
+						.column-teacher-item p {
+							min-height: 42px;
+							font-size: 14px;
+							color: #666;
+						}
+					</style>
+					<div class="col-lg-9 col-md-9 col-sm-12 col-xs-12">
+						<div class="column-content">
+
+							<div frag="窗口6" portletmode="simpleColumnAttri">
+								<div class="column-title">
+									行政办公室
+									<div class="column-breadcrumb">
+										<i class="glyphicon glyphicon-home" aria-hidden="true"></i>
+										<a href="/main.htm" target="_self">首页</a><span class='possplit'>&nbsp;&nbsp;</span><a href="/11197/list.htm" target="_self">师资中心</a><span class='possplit'>&nbsp;&nbsp;</span><a href="/11249/list.htm" target="_self"> 教职工名单</a><span class='possplit'>&nbsp;&nbsp;</span><a href="/29546/list.htm" target="_self">行政办公室</a>
+									</div>
+								</div>
+							</div>
+
+							<div class="subDoctor_year">
+								<span>字母检索：</span>
+								<div class="subDoctor_year_info subDoctor_year_info_a">
+									<a href="javascript:void(0)" class="filter-item active">全部</a>
+									<a href="javascript:void(0)" class="filter-item">A</a>
+									<a href="javascript:void(0)" class="filter-item">B</a>
+									<a href="javascript:void(0)" class="filter-item">C</a>
+									<a href="javascript:void(0)" class="filter-item">D</a>
+									<a href="javascript:void(0)" class="filter-item">E</a>
+									<a href="javascript:void(0)" class="filter-item">F</a>
+									<a href="javascript:void(0)" class="filter-item">G</a>
+									<a href="javascript:void(0)" class="filter-item">H</a>
+									<a href="javascript:void(0)" class="filter-item">I</a>
+									<a href="javascript:void(0)" class="filter-item">J</a>
+									<a href="javascript:void(0)" class="filter-item">K</a>
+									<a href="javascript:void(0)" class="filter-item">L</a>
+									<a href="javascript:void(0)" class="filter-item">M</a>
+									<a href="javascript:void(0)" class="filter-item">N</a>
+									<a href="javascript:void(0)" class="filter-item">O</a>
+									<a href="javascript:void(0)" class="filter-item">P</a>
+									<a href="javascript:void(0)" class="filter-item">Q</a>
+									<a href="javascript:void(0)" class="filter-item">R</a>
+									<a href="javascript:void(0)" class="filter-item">S</a>
+									<a href="javascript:void(0)" class="filter-item">T</a>
+									<a href="javascript:void(0)" class="filter-item">U</a>
+									<a href="javascript:void(0)" class="filter-item">V</a>
+									<a href="javascript:void(0)" class="filter-item">W</a>
+									<a href="javascript:void(0)" class="filter-item">X</a>
+									<a href="javascript:void(0)" class="filter-item">Y</a>
+									<a href="javascript:void(0)" class="filter-item">Z</a>
+								</div>
+							</div>
+							<div class="column-teacher-list" frag="窗口30" portletmode="simpleList">								<div class="row">
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="B">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/11/82/27cf2c294e4eb1df047107707d15/1e4469e2-41f1-48b4-8750-5f3b097b19b2.jpg" alt="白志凤" />
+												<h3>白志凤</h3>
+												<p><a href='/49/35/c29546a543029/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="C">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/79/96/08de11c948569fbe971f3518a6fb/2046eee8-b120-45d5-b323-33dec4369ee3.jpg" alt="仇馨玥" />
+												<h3>仇馨玥</h3>
+												<p><a href='/49/36/c29546a543030/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="C">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/83/84/13e43f3b4f9b87438b7e9da78de9/353a514a-9b0c-43e1-b915-fa186e677f8f.jpg" alt="陈国凤" />
+												<h3>陈国凤</h3>
+												<p><a href='/49/3a/c29546a543034/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="D">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/c9/a4/421c4af94913b946b37fd125fc54/3dfb0cee-c1ba-43a8-aa8e-cc6ffb67b1f3.jpg" alt="邓飞霞" />
+												<h3>邓飞霞</h3>
+												<p><a href='/4a/95/c29546a543381/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="G">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/f6/66/1752ed9344649dea0721c08ecf27/4f291845-1bb8-4d55-a5d8-5944a5704b55.jpg" alt="高珊" />
+												<h3>高珊</h3>
+												<p><a href='/49/37/c29546a543031/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="J">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/7f/52/f375e17a42879a5ea55c0fb004c0/b48c9837-e118-4dec-b72c-4130a809be54.jpg" alt="居民" />
+												<h3>居民</h3>
+												<p><a href='/49/3b/c29546a543035/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="K">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/32/73/13f753f841ddb8da93d97beb3546/987738bf-d683-4e32-8a8a-25a2b2c378fd.jpg" alt="邝泉声" />
+												<h3>邝泉声</h3>
+												<p><a href='/49/3c/c29546a543036/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="L">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/9b/1b/428b12fd41c59606f476fcd57650/43d16204-4399-4119-94bf-a2a4031fc269.jpg" alt="李映" />
+												<h3>李映</h3>
+												<p><a href='/49/3d/c29546a543037/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="W">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/43/70/b3b0b1c04d72a3040527ab0fa81f/a6ea5186-7df4-4405-85c5-b1795b50c9ed.jpg" alt="王栋" />
+												<h3>王栋</h3>
+												<p><a href='/49/41/c29546a543041/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="W">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/78/53/86888ed64fdf96e07912a760e90a/d86f0a30-08fa-4297-a3bb-09857a2cf224.jpg" alt="王绍丹" />
+												<h3>王绍丹</h3>
+												<p><a href='/49/40/c29546a543040/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="W">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/33/f3/75d6d57b464d81ea5b624d250d57/acea2e55-e5de-41f3-acdf-e4e4449131f9.jpg" alt="王莉" />
+												<h3>王莉</h3>
+												<p><a href='/49/3f/c29546a543039/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="X">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/b8/eb/895590cd4def9ee08ae2adcb2814/97453358-e156-487c-947d-7f7d3c37a104.jpg" alt="徐超" />
+												<h3>徐超</h3>
+												<p><a href='/49/42/c29546a543042/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="Y">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/00/cb/ed93378d497c999ff1cc13113a32/bcbc398e-c5f7-44ff-be61-17c3f3d293bb.jpg" alt="弋维君" />
+												<h3>弋维君</h3>
+												<p><a href='/49/43/c29546a543043/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+									<div class="col-lg-3 col-md-6 col-xs-12 column-teacher"  data-letter="Z">
+
+											<div class="column-teacher-item">
+												<img src="/_upload/article/images/d9/cd/116d709f43f2aa373e3d25ec3b30/7eb7710a-c573-47b9-b63e-ccf321eea5a4.png" alt="张若茜" />
+												<h3>张若茜</h3>
+												<p><a href='/49/47/c29546a543047/page.htm' target='_blank' title=''></a></p>
+											</div>
+										</a>
+									</div>
+									
+								</div>
+							<script> 
+var wp_pagingbarJson = [{ 
+'usedObj':'articleList', 
+'pagingType':'1', 
+'locale':'1', 
+'pageIndex':'1', 
+'pages':'1', 
+'pageSize':'150', 
+'total':'14', 
+'currURL':'/29546/list.htm', 
+'firstURL':'javascript:void(0);', 
+'prevURL':'javascript:void(0);', 
+'nextURL':'javascript:void(0);', 
+'lastURL':'javascript:void(0);' 
+}]; 
+</script> 
+</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Common Footer -->
+		<footer class="outer footer">
+			<div class="inner container">
+				<div class="row">
+					<div class="col-lg-8 col-md-8 col-sm-12 col-xs-12">
+						<div class="footer-item">
+							<div class="footer-logo">
+								<img src="/_upload/tpl/04/5d/1117/template1117/static/img/footer_logo.png" alt="苏州大学计算机科学与技术学院(软件学院)" />
+							</div>
+							<div class="footer-contact">
+								<p>联系方式：0512-65113107</p>
+								<p>联系地址：苏州市干将东路333号</p>
+								<p>邮编：215008</p>
+								<p>院长信箱：scst@suda.edu.cn</p>
+							</div>
+						</div>
+					</div>
+					<div class="col-lg-4 col-md-4 col-sm-12 col-xs-12">
+						<div class="footer-item">
+							<div class="footer-qrcode">
+								<img src="http://www.suda.edu.cn/images/weixin.jpg" alt="微信公众号" />
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>
+		<script src="/_upload/tpl/04/5d/1117/template1117/static/js/bootstrap.min.js"></script>
+		<script src="/_upload/tpl/04/5d/1117/template1117/static/js/app.js"></script>
+		<script>
+			var arr = [
+				"一",
+				"二",
+				"三",
+				"四",
+				"五",
+				"六",
+				"七",
+				"八",
+				"九",
+				"十",
+				"十一",
+				"十二"
+			];
+			$(".dateConvert").html(function () {
+				return arr[parseInt(this.innerHTML, 10) - 1] + "月";
+			});
+			$(".filter-item").click(function () {
+			var $filterItem = $(this);
+			var searchLetter = $filterItem.text();
+			console.log("点击了" + searchLetter)
+			$filterItem.addClass("active").siblings().removeClass("active");
+			if (searchLetter === "全部") {
+				$(".column-teacher").show();
+			} else {
+				$('.column-teacher[data-letter="' + searchLetter + '"]').show();
+				$('.column-teacher:not([data-letter="' + searchLetter + '"])').hide();
+			}
+			});
+		</script>
+	</body>
+</html>
+ <img src="/_visitcount?siteId=289&type=2&columnId=29546" style="display:none" width="0" height="0"/>
